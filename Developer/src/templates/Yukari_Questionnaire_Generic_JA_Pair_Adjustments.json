@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 5,
+  "kind": "template",
+  "title": "{{activity}}の班分けに関する意向調査",
+  "variables": {
+    "activity": "実習",
+    "deadline": "［締切日時］",
+    "officialEnd": "［所定の終了時刻］",
+    "teamSize": 4,
+    "retention": "［保管期間］",
+    "courseAcademicYear": null,
+    "courseYearOfStudy": null
+  },
+  "constants": {
+    "rowsPerPage": 25,
+    "blankScore": 3,
+    "lowScoreGuide": "1〜2割"
+  },
+  "deliveryChecklist": {
+    "authenticateRespondents": true,
+    "recordRespondentIdentifier": true,
+    "allowResponseEditing": false,
+    "sendResponseCopy": false,
+    "showResultsSummary": false,
+    "allowNewSubmissionsBeforeDeadline": true,
+    "allowSavingResponses": false
+  },
+  "rosterFields": [
+    "studentId",
+    "name",
+    "respondentUsername",
+    "shortDisplay",
+    "admissionYear",
+    "isRepeater",
+    "isTransfer",
+    "sectionGroup"
+  ],
+  "pages": [
+    {
+      "id": "intro",
+      "title": "{{activity}}の班分けに関する意向調査",
+      "description": [
+        "{{activity}}では原則{{teamSize}}人の班で学びます。班編成の参考にするため、皆さんの意向を伺います。",
+        "回答締切　{{deadline}}",
+        "回答は班編成に使用し、成績評価には影響しません。担当者が管理し、{{retention}}の取り決めに従って削除します。",
+        "締切までは新たに回答できます。最後の回答を採用します。送信後はフォームから回答を見返せません。"
+      ],
+      "items": []
+    },
+    {
+      "id": "privacy",
+      "title": "ここから班組み調査",
+      "description": [
+        "回答は任意です。個々の回答はアンケート担当者が管理します。回答しない場合も班編成の対象になります。"
+      ],
+      "items": []
+    },
+    {
+      "id": "motivation",
+      "title": "意欲と時間の余裕",
+      "description": [
+        "{{activity}}への意欲について、今の自分にいちばん近いものを選んでください。意欲や時間の余裕も班編成の参考にします。"
+      ],
+      "items": [
+        {
+          "id": "motivation",
+          "type": "singleChoice",
+          "title": "{{activity}}へのモチベーション",
+          "description": "「{{activity}}を楽しみにしており、がんばりたい」という言葉に、どのくらい同意できますか？",
+          "required": false,
+          "options": [
+            {
+              "label": "😃 同意できる",
+              "value": 5
+            },
+            {
+              "label": "🙂 やや同意できる",
+              "value": 4
+            },
+            {
+              "label": "😐 どちらともいえない",
+              "value": 3
+            },
+            {
+              "label": "😨 やや同意できない",
+              "value": 2
+            },
+            {
+              "label": "😱 同意できない",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "id": "time",
+          "type": "singleChoice",
+          "title": "{{activity}}に割ける時間",
+          "description": "所定の終了時刻は{{officialEnd}}です。活動が延びる場合、どのくらい遅くまで取り組めそうですか？",
+          "required": false,
+          "options": [
+            {
+              "label": "🦉 終了予定時刻より2時間以上遅くまで取り組める",
+              "value": 5
+            },
+            {
+              "label": "🦊 終了予定時刻より1時間半程度遅くまで取り組める",
+              "value": 4
+            },
+            {
+              "label": "🐶 終了予定時刻より30分程度までなら取り組める",
+              "value": 3
+            },
+            {
+              "label": "🐰 終了予定時刻の45分程度前までに終えたい",
+              "value": 2
+            },
+            {
+              "label": "🐔 終了予定時刻の1時間半程度前までに終えたい",
+              "value": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "instructions",
+      "title": "入力方法",
+      "description": [
+        "同じ班で{{activity}}をすると仮定して、自分が気持ちよく学び、成果を上げられそうかを5段階で答えてください。普段の仲のよさと答えが違ってもかまいません。",
+        "5 😃 よい／4 🙂 ややよい／3 😑 どちらでもない／2 😨 ややわるい／1 😱 わるい",
+        "自分の欄や判断しにくい相手の欄は空けられます。空欄は{{blankScore}}として扱います。希望をできるだけ生かしますが、すべての希望に沿えるとは限りません。"
+      ],
+      "items": []
+    },
+    {
+      "id": "rating_guide",
+      "title": "1と2を付けるときの目安",
+      "description": [
+        "1と2は合わせて名簿全体の{{lowScoreGuide}}程度までを目安にしてください。判断しにくい場合は空欄のまま進めます。",
+        "この後、名簿が{{ratingPageCount}}ページに分かれて続きます。"
+      ],
+      "items": []
+    },
+    {
+      "id": "ratings",
+      "type": "rosterPages",
+      "sortBy": "studentId",
+      "groupBy": "sectionGroup",
+      "rowsFrom": "shortDisplay",
+      "maxRowsPerPage": "{{rowsPerPage}}",
+      "skipEmptyGroups": true,
+      "title": "組合せの意向 {{ratingPageIndex}}/{{ratingPageCount}}",
+      "description": [
+        "{{groupTitle}}（学籍番号順）",
+        "{{groupFirst}}〜{{groupLast}}人目",
+        "1と2は合わせて全体の{{lowScoreGuide}}程度まで。空欄は{{blankScore}}として扱います。"
+      ],
+      "grid": {
+        "id": "peer_preferences",
+        "type": "singleChoiceGrid",
+        "title": "同じ班で{{activity}}をするとしたら？",
+        "description": "選択肢が端まで見えない場合は、画面を横向きにするか、表を左右にスクロールしてください。",
+        "required": false,
+        "oneResponsePerColumn": false,
+        "columns": [
+          {
+            "label": "5 😃",
+            "value": 5
+          },
+          {
+            "label": "4 🙂",
+            "value": 4
+          },
+          {
+            "label": "3 😑",
+            "value": 3
+          },
+          {
+            "label": "2 😨",
+            "value": 2
+          },
+          {
+            "label": "1 😱",
+            "value": 1
+          }
+        ]
+      },
+      "appendToLastPage": [
+        {
+          "id": "confirm_scale",
+          "type": "singleChoice",
+          "title": "間違ってませんか？",
+          "description": "5 😃（よい）と1 😱（わるい）を取り違えていませんか？",
+          "required": true,
+          "options": [
+            {
+              "label": "大丈夫です👍",
+              "value": "confirmed",
+              "navigation": {
+                "action": "goToPage",
+                "pageId": "finish"
+              }
+            },
+            {
+              "label": "やり直します",
+              "value": "review",
+              "navigation": {
+                "action": "goToPage",
+                "pageId": "instructions"
+              }
+            }
+          ]
+        }
+      ],
+      "groupOrderFrom": "rosterClassification.sectionOrder",
+      "groupTitlesFrom": "rosterClassification.sectionTitles"
+    },
+    {
+      "id": "finish",
+      "title": "送信",
+      "description": [
+        "［送信］をクリックして終了します。"
+      ],
+      "items": [],
+      "onContinue": {
+        "action": "submit"
+      }
+    }
+  ],
+  "rosterClassification": {
+    "mode": "explicitOrSingleSection",
+    "defaultSection": "all",
+    "sectionOrder": [
+      "all"
+    ],
+    "sectionTitles": {
+      "all": "履修生"
+    },
+    "optionalMode": "rosterFlags",
+    "rosterFlags": {
+      "rules": [
+        {
+          "field": "isTransfer",
+          "equals": 1,
+          "sectionGroup": "transfer"
+        },
+        {
+          "field": "isRepeater",
+          "equals": 1,
+          "sectionGroup": "retake"
+        },
+        {
+          "otherwise": "regular"
+        }
+      ],
+      "sectionOrder": [
+        "retake",
+        "regular",
+        "transfer"
+      ],
+      "sectionTitles": {
+        "retake": "標準履修年次から遅れている入学者",
+        "regular": "通常の履修年次の入学者",
+        "transfer": "編入生"
+      },
+      "invalidInput": "review"
+    }
+  },
+  "derivedValues": {
+    "standardAdmissionYear": {
+      "formula": "courseAcademicYear - courseYearOfStudy + 1",
+      "when": "bothProvided"
+    }
+  },
+  "responseProcessing": {
+    "deadlinePolicy": "lastSubmissionAtOrBeforeDeadline",
+    "preserveBlankCells": true,
+    "blankScoreFrom": "constants.blankScore"
+  },
+  "settingsProfiles": {
+    "schemaVersion": 1,
+    "scope": "perCourseProfile",
+    "autoSave": {
+      "trigger": "onSettingsChange",
+      "storage": "localBrowser",
+      "onStorageError": "showUnsavedStatusAndKeepExportAvailable"
+    },
+    "restore": {
+      "onOpen": "restoreLastProfile",
+      "importMode": "previewThenSaveAsNewProfile",
+      "invalidImport": "leaveCurrentProfileUnchanged"
+    },
+    "export": {
+      "format": "json",
+      "fileNamePattern": "Yukari_Settings_{profileName}.json",
+      "include": [
+        "variables",
+        "constants",
+        "rosterClassification",
+        "deliveryChecklist",
+        "adapterSettings",
+        "pairAdjustments.suppression",
+        "pairAdjustments.promotion"
+      ],
+      "exclude": [
+        "studentRoster",
+        "resolvedGridRows",
+        "rawResponses",
+        "studentCodeMapping",
+        "teamResults"
+      ]
+    }
+  },
+  "adapterSettings": {
+    "formProvider": "manual",
+    "identity": {
+      "sourceColumn": null,
+      "rosterKey": "respondentUsername",
+      "verifiedByInstitution": true
+    },
+    "columnMapping": {
+      "timestamp": null,
+      "motivation": null,
+      "time": null,
+      "peerLabelPattern": null,
+      "confirmation": null
+    },
+    "timestamp": {
+      "timeZone": null,
+      "locale": null
+    },
+    "roster": {
+      "shortDisplayMode": "provided",
+      "emailGeneration": null
+    },
+    "responsePolicy": {
+      "duplicates": "lastBeforeDeadline",
+      "unsubmitted": "keepWithBlankResponses",
+      "unknownChoice": "review",
+      "unmatchedRespondent": "review"
+    },
+    "formLayout": {
+      "showProgress": true,
+      "reviewTargetPageId": "instructions"
+    }
+  },
+  "rosterFlags": {
+    "allowedValues": [
+      0,
+      1
+    ],
+    "blankOrInvalid": "reviewWhenUsedByActiveRule",
+    "fields": {
+      "isRepeater": {
+        "0": "現役",
+        "1": "留年"
+      },
+      "isTransfer": {
+        "0": "通常入学",
+        "1": "編入"
+      }
+    }
+  },
+  "pairAdjustments": {
+    "displayBeforeApplying": true,
+    "automaticApplication": false,
+    "matching": "bothIdsMatchSamePattern",
+    "maxRulesPerDirection": 1,
+    "export": {
+      "format": "text",
+      "oneEntryPerGroup": true,
+      "source": "codedStudentIds",
+      "preserveStudentIds": true,
+      "patternConstruction": {
+        "escapeRegexMetacharacters": true,
+        "deduplicateIds": true,
+        "joinWith": "|",
+        "wrapper": "^(?:{alternatives})$"
+      },
+      "adjustmentAppliesWhen": "bothStudentIdsMatchSamePattern",
+      "skipWhenDisabled": true,
+      "skipGroupsWithFewerThanTwoMembers": true,
+      "show": [
+        "groupLabel",
+        "memberCount",
+        "unorderedPairCount",
+        "regex"
+      ],
+      "unorderedPairCountFormula": "n * (n - 1) / 2",
+      "recipient": "questionnaireCoordinator",
+      "includedInStudentForm": false
+    },
+    "suppression": {
+      "enabled": false,
+      "rule": null,
+      "example": {
+        "label": "編入生",
+        "field": "isTransfer",
+        "equals": 1
+      },
+      "targetControl": "Yukari 3 suppression"
+    },
+    "promotion": {
+      "enabled": false,
+      "rule": null,
+      "example": {
+        "label": "再履修生",
+        "field": "isRepeater",
+        "equals": 1
+      },
+      "targetControl": "Yukari 3 promotion",
+      "note": "isRepeater は例。実運用で再履修と留年を区別する場合は別の属性を用いる。"
+    },
+    "overlap": "warnAndDisplayBothDirectionsBeforeExport"
+  }
+}

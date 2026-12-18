@@ -1,0 +1,101 @@
+﻿class,group,studentID,name,userName,shortDisplay
+C01,A,m9900001,Adams Camila,m9900001@sample.edu,001 AdamsC
+C01,A,m9900002,Ahmed Nathan,m9900002@sample.edu,002 AhmedN
+C01,A,m9900003,Ali Luca,m9900003@sample.edu,003 AliL
+C01,A,m9900004,Almeida Wei,m9900004@sample.edu,004 AlmeidaW
+C01,A,m9900005,Anand David,m9900005@sample.edu,005 AnandD
+C01,A,m9900006,Anderson Maya,m9900006@sample.edu,006 AndersonM
+C01,A,m9900007,Aoki Mei,m9900007@sample.edu,007 AokiM
+C01,A,m9900008,Baker Anika,m9900008@sample.edu,008 BakerA
+C01,A,m9900009,Banerjee Yara,m9900009@sample.edu,009 BanerjeeY
+C01,A,m9900010,Becker Jia,m9900010@sample.edu,010 BeckerJ
+C01,B,m9900011,Brown Diego,m9900011@sample.edu,011 Brown Diego
+C01,B,m9900012,Brown Henry,m9900012@sample.edu,012 Brown Henry
+C01,B,m9900013,Campbell Grace,m9900013@sample.edu,013 CampbellG
+C01,B,m9900014,Castillo Wei,m9900014@sample.edu,014 CastilloW
+C01,B,m9900015,Chen Lucia,m9900015@sample.edu,015 ChenL
+C01,B,m9900016,Choi Kenji,m9900016@sample.edu,016 ChoiK
+C01,B,m9900017,Cohen Chen,m9900017@sample.edu,017 CohenC
+C01,B,m9900018,Costa Grace,m9900018@sample.edu,018 CostaG
+C01,B,m9900019,Das Ella,m9900019@sample.edu,019 DasE
+C01,B,m9900020,Davis Clara,m9900020@sample.edu,020 DavisC
+C01,C,m9900021,Dubois Amira,m9900021@sample.edu,021 Dubois Amira
+C01,C,m9900022,Dubois David,m9900022@sample.edu,022 Dubois David
+C01,C,m9900023,Edwards Clara,m9900023@sample.edu,023 EdwardsC
+C01,C,m9900024,El-Sayed Ravi,m9900024@sample.edu,024 El-SayedR
+C01,C,m9900025,Evans Leila,m9900025@sample.edu,025 EvansL
+C01,C,m9900026,Farah Wei,m9900026@sample.edu,026 FarahW
+C01,C,m9900027,Ferreira Mia,m9900027@sample.edu,027 FerreiraM
+C01,C,m9900028,Flores Mia,m9900028@sample.edu,028 Flores Mia
+C01,C,m9900029,Flores Wei,m9900029@sample.edu,029 Flores Wei
+C01,C,m9900030,Fraser Hazel,m9900030@sample.edu,030 FraserH
+C01,D,m9900031,Garcia Henry,m9900031@sample.edu,031 Garcia Henry
+C01,D,m9900032,Garcia Nathan,m9900032@sample.edu,032 Garcia Nathan
+C01,D,m9900033,Gomez Adam,m9900033@sample.edu,033 GomezA
+C01,D,m9900034,Green Aisha,m9900034@sample.edu,034 GreenA
+C01,D,m9900035,Gupta Abigail,m9900035@sample.edu,035 GuptaA
+C01,D,m9900036,Haddad Haruto,m9900036@sample.edu,036 HaddadH
+C01,D,m9900037,Hassan Sara,m9900037@sample.edu,037 HassanS
+C01,D,m9900038,Hernandez Kai,m9900038@sample.edu,038 HernandezK
+C01,D,m9900039,Hill Elias,m9900039@sample.edu,039 Hill Elias
+C01,D,m9900040,Hill Hazel,m9900040@sample.edu,040 Hill Hazel
+C01,E,m9900041,Huang Jacob,m9900041@sample.edu,041 HuangJ
+C01,E,m9900042,Ibrahim Aisha,m9900042@sample.edu,042 IbrahimA
+C01,E,m9900043,Jackson Grace,m9900043@sample.edu,043 JacksonG
+C01,E,m9900044,Kim Diego,m9900044@sample.edu,044 KimD
+C01,E,m9900045,Klein Carmen,m9900045@sample.edu,045 Klein Carmen
+C01,E,m9900046,Klein Naomi,m9900046@sample.edu,046 Klein Naomi
+C01,E,m9900047,Kwon Ella,m9900047@sample.edu,047 KwonE
+C01,E,m9900048,Lee Nathan,m9900048@sample.edu,048 LeeN
+C01,E,m9900049,Lewis Abigail,m9900049@sample.edu,049 LewisA
+C01,E,m9900050,Lim Miguel,m9900050@sample.edu,050 LimM
+C01,F,m9900051,Lopez Clara,m9900051@sample.edu,051 LopezC
+C01,F,m9900052,Martin Theo,m9900052@sample.edu,052 MartinT
+C01,F,m9900053,Miller Daniel,m9900053@sample.edu,053 Miller Daniel
+C01,F,m9900054,Miller Maya,m9900054@sample.edu,054 Miller Maya
+C01,F,m9900055,Morales Liam,m9900055@sample.edu,055 MoralesL
+C01,F,m9900056,Morgan Imani,m9900056@sample.edu,056 MorganI
+C01,F,m9900057,Nakamura Hazel,m9900057@sample.edu,057 NakamuraH
+C01,F,m9900058,Nguyen Kenji,m9900058@sample.edu,058 NguyenK
+C01,F,m9900059,Novak Sofia,m9900059@sample.edu,059 NovakS
+C01,F,m9900060,Okafor Victor,m9900060@sample.edu,060 OkaforV
+C01,G,m9900061,Oliveira Alejandro,m9900061@sample.edu,061 OliveiraA
+C01,G,m9900062,O’Brien Eva,m9900062@sample.edu,062 O’BrienE
+C01,G,m9900063,Park Noor,m9900063@sample.edu,063 ParkN
+C01,G,m9900064,Patel Camila,m9900064@sample.edu,064 Patel Camila
+C01,G,m9900065,Patel Hannah,m9900065@sample.edu,065 Patel Hannah
+C01,G,m9900066,Perez Lucia,m9900066@sample.edu,066 PerezL
+C01,G,m9900067,Pham Gabriel,m9900067@sample.edu,067 PhamG
+C01,G,m9900068,Price Daniel,m9900068@sample.edu,068 Price Daniel
+C01,G,m9900069,Price Julia,m9900069@sample.edu,069 Price Julia
+C01,G,m9900070,Rahman Arjun,m9900070@sample.edu,070 RahmanA
+C01,H,m9900071,Reyes Sofia,m9900071@sample.edu,071 ReyesS
+C01,H,m9900072,Rivera Valentina,m9900072@sample.edu,072 RiveraV
+C01,H,m9900073,Rossi Hannah,m9900073@sample.edu,073 Rossi Hannah
+C01,H,m9900074,Rossi Valentina,m9900074@sample.edu,074 Rossi Valentina
+C01,H,m9900075,Roy Luis,m9900075@sample.edu,075 RoyL
+C01,H,m9900076,Sanchez Javier,m9900076@sample.edu,076 SanchezJ
+C01,H,m9900077,Santos Diego,m9900077@sample.edu,077 Santos Diego
+C01,H,m9900078,Santos Kenji,m9900078@sample.edu,078 Santos Kenji
+C01,H,m9900079,Sharma Elena,m9900079@sample.edu,079 SharmaE
+C01,H,m9900080,Silva Amira,m9900080@sample.edu,080 SilvaA
+C01,J,m9900081,Singh Mira,m9900081@sample.edu,081 SinghM
+C01,J,m9900082,Smith Hazel,m9900082@sample.edu,082 Smith Hazel
+C01,J,m9900083,Smith Mei,m9900083@sample.edu,083 Smith Mei
+C01,J,m9900084,Suzuki Rosa,m9900084@sample.edu,084 SuzukiR
+C01,J,m9900085,Tan Julia,m9900085@sample.edu,085 Tan Julia
+C01,J,m9900086,Tan Rafael,m9900086@sample.edu,086 Tan Rafael
+C01,J,m9900087,Taylor Ella,m9900087@sample.edu,087 TaylorE
+C01,J,m9900088,Thomas Aaron,m9900088@sample.edu,088 ThomasA
+C01,J,m9900089,Tran Noor,m9900089@sample.edu,089 TranN
+C01,J,m9900090,Walker Nathan,m9900090@sample.edu,090 WalkerN
+C01,K,m9900091,Wang Yara,m9900091@sample.edu,091 WangY
+C01,K,m9900092,Wilson Benjamin,m9900092@sample.edu,092 WilsonB
+C01,K,m9900093,Wright Carmen,m9900093@sample.edu,093 WrightC
+C01,K,m9900094,Yamamoto Lina,m9900094@sample.edu,094 YamamotoL
+C01,K,m9900095,Yang Mei,m9900095@sample.edu,095 YangM
+C01,K,m9900096,Young Kai,m9900096@sample.edu,096 YoungK
+C01,K,m9900097,Yusuf Benjamin,m9900097@sample.edu,097 YusufB
+C01,K,m9900098,Zhang David,m9900098@sample.edu,098 ZhangD
+C01,K,m9900099,Zhou Avery,m9900099@sample.edu,099 Zhou Avery
+C01,K,m9900100,Zhou Elena,m9900100@sample.edu,100 Zhou Elena

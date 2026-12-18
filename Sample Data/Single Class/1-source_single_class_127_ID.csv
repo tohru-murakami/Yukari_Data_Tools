@@ -1,0 +1,128 @@
+﻿studentID,name,userName,plus,minus,shortDisplay
+m9700001,Abdullah Dian,m9700001@sample.edu,1,0,97-001 AbdullahD
+m9700002,Abidin Galih,m9700002@sample.edu,1,0,97-002 AbidinG
+m9800001,Adiputra Retno,m9800001@sample.edu,1,0,98-001 AdiputraR
+m9900001,Adiwijaya Fikri,m9900001@sample.edu,0,0,001 AdiwijayaF
+m9900002,Akbar Rani,m9900002@sample.edu,0,0,002 Akbar Rani
+m9900003,Akbar Rendra,m9900003@sample.edu,0,0,003 Akbar Rendra
+m9900004,Alatas Rani,m9900004@sample.edu,0,0,004 AlatasR
+m9900005,Amalia Akmal,m9900005@sample.edu,0,0,005 AmaliaA
+m9900006,Ananda Yoga,m9900006@sample.edu,0,0,006 AnandaY
+m9900007,Andika Ayu,m9900007@sample.edu,0,0,007 AndikaA
+m9900008,Anggraini Dimas,m9900008@sample.edu,0,0,008 AnggrainiD
+m9900009,Apriliani Tiara,m9900009@sample.edu,0,0,009 AprilianiT
+m9900010,Ardiansyah Arini,m9900010@sample.edu,0,0,010 ArdiansyahA
+m9900011,Arifin Bima,m9900011@sample.edu,0,0,011 ArifinB
+m9900012,Aritonang Nia,m9900012@sample.edu,0,0,012 AritonangN
+m9900013,Asmara Haris,m9900013@sample.edu,0,0,013 AsmaraH
+m9900014,Azhar Damar,m9900014@sample.edu,0,0,014 Azhar Damar
+m9900015,Azhar Fadli,m9900015@sample.edu,0,0,015 Azhar Fadli
+m9900016,Bahar Ajeng,m9900016@sample.edu,0,0,016 BaharA
+m9900017,Baskara,m9900017@sample.edu,0,0,017 Baskara
+m9900018,Basri Ajeng,m9900018@sample.edu,0,0,018 BasriA
+m9900019,Batubara Bima,m9900019@sample.edu,0,0,019 BatubaraB
+m9900020,Budiman Retno,m9900020@sample.edu,0,0,020 BudimanR
+m9900021,Cahyadi Bagas,m9900021@sample.edu,0,0,021 CahyadiB
+m9900022,Chandra Bintang,m9900022@sample.edu,0,0,022 ChandraB
+m9900023,Damanik Galih,m9900023@sample.edu,0,0,023 DamanikG
+m9900024,Darmawan Sekar,m9900024@sample.edu,0,0,024 DarmawanS
+m9900025,Daulay Rafi,m9900025@sample.edu,0,0,025 DaulayR
+m9900026,Dewangga,m9900026@sample.edu,0,0,026 Dewangga
+m9900027,Dewantara Tania,m9900027@sample.edu,0,0,027 DewantaraT
+m9900028,Dewi Rangga,m9900028@sample.edu,0,0,028 DewiR
+m9900029,Dwi Rangga,m9900029@sample.edu,0,0,029 DwiR
+m9900030,Fahmi Ahmad,m9900030@sample.edu,0,0,030 FahmiA
+m9900031,Fauzan Haris,m9900031@sample.edu,0,0,031 FauzanH
+m9900032,Gunawan Nabila,m9900032@sample.edu,0,0,032 Gunawan Nabila
+m9900033,Gunawan Zahra,m9900033@sample.edu,0,0,033 Gunawan Zahra
+m9900034,Halim Najwa,m9900034@sample.edu,0,0,034 Halim Najwa
+m9900035,Halim Rizki,m9900035@sample.edu,0,0,035 Halim Rizki
+m9900036,Handayani Dimas,m9900036@sample.edu,0,0,036 HandayaniD
+m9900037,Harahap Ratih,m9900037@sample.edu,0,0,037 HarahapR
+m9900038,Hardiman,m9900038@sample.edu,0,0,038 Hardiman
+m9900039,Harsono Nisa,m9900039@sample.edu,0,0,039 HarsonoN
+m9900040,Haryanto Rina,m9900040@sample.edu,0,0,040 HaryantoR
+m9900041,Hasan Gita,m9900041@sample.edu,0,0,041 Hasan Gita
+m9900042,Hasan Yudha,m9900042@sample.edu,0,0,042 Hasan Yudha
+m9900043,Hidayat Ajeng,m9900043@sample.edu,0,0,043 Hidayat Ajeng
+m9900044,Hidayat Gita,m9900044@sample.edu,0,0,044 Hidayat Gita
+m9900045,Hutabarat Rangga,m9900045@sample.edu,0,0,045 HutabaratR
+m9900046,Irawan Nisa,m9900046@sample.edu,0,0,046 IrawanN
+m9900047,Iskandar Sekar,m9900047@sample.edu,0,0,047 Iskandar Sekar
+m9900048,Iskandar Yudha,m9900048@sample.edu,0,0,048 Iskandar Yudha
+m9900049,Jamil Ahmad,m9900049@sample.edu,0,0,049 JamilA
+m9900050,Kadir Nabila,m9900050@sample.edu,0,0,050 Kadir Nabila
+m9900051,Kadir Nisa,m9900051@sample.edu,0,0,051 Kadir Nisa
+m9900052,Karmila Citra,m9900052@sample.edu,0,0,052 Karmila Citra
+m9900053,Karmila Rafi,m9900053@sample.edu,0,0,053 Karmila Rafi
+m9900054,Kartika Dimas,m9900054@sample.edu,0,0,054 Kartika Dimas
+m9900055,Kartika Nadya,m9900055@sample.edu,0,0,055 Kartika Nadya
+m9900056,Kurniawan Danu,m9900056@sample.edu,0,0,056 KurniawanD
+m9900057,Kusnadi,m9900057@sample.edu,0,0,057 Kusnadi
+m9900058,Kusuma Nadya,m9900058@sample.edu,0,0,058 Kusuma Nadya
+m9900059,Kusuma Rangga,m9900059@sample.edu,0,0,059 Kusuma Rangga
+m9900060,Latif Wahyu,m9900060@sample.edu,0,0,060 LatifW
+m9900061,Lestari Fadli,m9900061@sample.edu,0,0,061 LestariF
+m9900062,Lubis Nisa,m9900062@sample.edu,0,0,062 LubisN
+m9900063,Mahendra Anisa,m9900063@sample.edu,0,0,063 Mahendra Anisa
+m9900064,Mahendra Rizki,m9900064@sample.edu,0,0,064 Mahendra Rizki
+m9900065,Maulana Eka,m9900065@sample.edu,0,0,065 MaulanaE
+m9900066,Melati Akmal,m9900066@sample.edu,0,0,066 MelatiA
+m9900067,Mulyadi Aditya,m9900067@sample.edu,0,0,067 MulyadiA
+m9900068,Nasution Tiara,m9900068@sample.edu,0,0,068 NasutionT
+m9900069,Nugraha Retno,m9900069@sample.edu,0,0,069 NugrahaR
+m9900070,Nuraini Aditya,m9900070@sample.edu,0,0,070 NurainiA
+m9900071,Pangaribuan Rendra,m9900071@sample.edu,0,0,071 PangaribuanR
+m9900072,Parlindungan Ajeng,m9900072@sample.edu,0,0,072 ParlindunganA
+m9900073,Pohan Sekar,m9900073@sample.edu,0,0,073 PohanS
+m9900074,Prabowo Akmal,m9900074@sample.edu,0,0,074 PrabowoA
+m9900075,Prakoso Eka,m9900075@sample.edu,0,0,075 PrakosoE
+m9900076,Prasetya Sekar,m9900076@sample.edu,0,0,076 PrasetyaS
+m9900077,Pratama Bima,m9900077@sample.edu,0,0,077 PratamaB
+m9900078,Purnomo,m9900078@sample.edu,0,0,078 Purnomo
+m9900079,Putra Rendra,m9900079@sample.edu,0,0,079 Putra Rendra
+m9900080,Putra Tania,m9900080@sample.edu,0,0,080 Putra Tania
+m9900081,Putri Aditama,m9900081@sample.edu,0,0,081 PutriA
+m9900082,Rahayu Aditya,m9900082@sample.edu,0,0,082 RahayuA
+m9900083,Ramadhan Fadli,m9900083@sample.edu,0,0,083 RamadhanF
+m9900084,Ramli Galih,m9900084@sample.edu,0,0,084 RamliG
+m9900085,Rangkuti Rizki,m9900085@sample.edu,0,0,085 Rangkuti Rizki
+m9900086,Rangkuti Zahra,m9900086@sample.edu,0,0,086 Rangkuti Zahra
+m9900087,Rizaldi Fikri,m9900087@sample.edu,0,0,087 RizaldiF
+m9900088,Rosadi Diah,m9900088@sample.edu,0,0,088 Rosadi Diah
+m9900089,Rosadi Nanda,m9900089@sample.edu,0,0,089 Rosadi Nanda
+m9900090,Salim Nisa,m9900090@sample.edu,0,0,090 SalimN
+m9900091,Saputra Aditya,m9900091@sample.edu,0,0,091 SaputraA
+m9900092,Saragih Bintang,m9900092@sample.edu,0,0,092 SaragihB
+m9900093,Sari Nadia,m9900093@sample.edu,0,0,093 SariN
+m9900094,Sembiring Citra,m9900094@sample.edu,0,0,094 Sembiring Citra
+m9900095,Sembiring Danu,m9900095@sample.edu,0,0,095 Sembiring Danu
+m9900096,Setiawan Farah,m9900096@sample.edu,0,0,096 SetiawanF
+m9900097,Simanjuntak Fadli,m9900097@sample.edu,0,0,097 Simanjuntak Fadli
+m9900098,Simanjuntak Galih,m9900098@sample.edu,0,0,098 Simanjuntak Galih
+m9900099,Siregar Nia,m9900099@sample.edu,0,0,099 SiregarN
+m9900100,Sitanggang Akmal,m9900100@sample.edu,0,0,100 SitanggangA
+m9900101,Sitorus Nadia,m9900101@sample.edu,0,0,101 SitorusN
+m9900102,Sugiarto Haris,m9900102@sample.edu,0,0,102 Sugiarto Haris
+m9900103,Sugiarto Yoga,m9900103@sample.edu,0,0,103 Sugiarto Yoga
+m9900104,Sukardi,m9900104@sample.edu,0,0,104 Sukardi
+m9900105,Sulistyo Yoga,m9900105@sample.edu,0,0,105 SulistyoY
+m9900106,Surya Dian,m9900106@sample.edu,0,0,106 SuryaD
+m9900107,Sutanto Nia,m9900107@sample.edu,0,0,107 Sutanto Nia
+m9900108,Sutanto Ratih,m9900108@sample.edu,0,0,108 Sutanto Ratih
+m9900109,Syahputra Anisa,m9900109@sample.edu,0,0,109 SyahputraA
+m9900501,Tanjung Galih,m9900501@sample.edu,0,1,501 TanjungG
+m9900502,Taufik Arini,m9900502@sample.edu,0,1,502 Taufik Arini
+m9900503,Taufik Wulan,m9900503@sample.edu,0,1,503 Taufik Wulan
+m9900504,Utama Retno,m9900504@sample.edu,0,1,504 UtamaR
+m9900505,Utami Wulan,m9900505@sample.edu,0,1,505 UtamiW
+m9900506,Wahyuni,m9900506@sample.edu,0,1,506 Wahyuni
+m9900507,Wardani Rendra,m9900507@sample.edu,0,1,507 WardaniR
+m9900508,Wibowo Rani,m9900508@sample.edu,0,1,508 WibowoR
+m9900509,Widjaja Fikri,m9900509@sample.edu,0,1,509 WidjajaF
+m9900510,Winata Citra,m9900510@sample.edu,0,1,510 WinataC
+m9900511,Wirawan Najwa,m9900511@sample.edu,0,1,511 WirawanN
+m9900512,Yuliani Dimas,m9900512@sample.edu,0,1,512 Yuliani Dimas
+m9900513,Yuliani Galih,m9900513@sample.edu,0,1,513 Yuliani Galih
+m9900514,Yulianto,m9900514@sample.edu,0,1,514 Yulianto
+m9900515,Zulkarnain Arini,m9900515@sample.edu,0,1,515 ZulkarnainA

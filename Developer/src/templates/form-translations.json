@@ -1,0 +1,290 @@
+{
+  "{{activity}}の班分けに関する意向調査": [
+    "Team Preferences for {{activity}}",
+    "Preferensi Tim untuk {{activity}}"
+  ],
+  "{{activity}}では原則{{teamSize}}人の班で学びます。班編成の参考にするため、皆さんの意向を伺います。": [
+    "For {{activity}}, you will usually work in teams of {{teamSize}}. Your preferences will help us form the teams.",
+    "Dalam {{activity}}, Anda biasanya akan belajar dalam tim beranggotakan {{teamSize}} orang. Preferensi Anda membantu kami menyusun tim."
+  ],
+  "回答締切　{{deadline}}": [
+    "Response deadline: {{deadline}}",
+    "Batas pengisian: {{deadline}}"
+  ],
+  "回答は班編成に使用し、成績評価には影響しません。担当者が管理し、{{retention}}の取り決めに従って削除します。": [
+    "Your responses are used to form teams and do not affect your grades. The survey coordinator manages and deletes them in accordance with the retention policy: {{retention}}.",
+    "Jawaban Anda digunakan untuk menyusun tim dan tidak memengaruhi nilai. Pengelola survei menyimpan dan menghapusnya sesuai ketentuan penyimpanan: {{retention}}."
+  ],
+  "締切までは新たに回答できます。最後の回答を採用します。送信後はフォームから回答を見返せません。": [
+    "You may submit again before the deadline. Only your latest submission counts. You cannot view a submission in the form after sending it.",
+    "Anda dapat mengirim jawaban baru sebelum batas waktu. Hanya jawaban terakhir yang digunakan. Setelah mengirim, Anda tidak dapat melihat kembali jawaban melalui formulir."
+  ],
+  "ここから班組み調査": [
+    "Team Preferences",
+    "Preferensi Tim"
+  ],
+  "回答は任意です。個々の回答はアンケート担当者が管理します。回答しない場合も班編成の対象になります。": [
+    "Participation is optional. The survey coordinator manages individual responses. You will still be assigned to a team if you do not respond.",
+    "Pengisian bersifat sukarela. Jawaban setiap mahasiswa dikelola oleh pengelola survei. Anda tetap akan ditempatkan dalam tim meskipun tidak mengisi."
+  ],
+  "意欲と時間の余裕": [
+    "Motivation and Time",
+    "Motivasi dan Waktu"
+  ],
+  "{{activity}}への意欲について、今の自分にいちばん近いものを選んでください。意欲や時間の余裕も班編成の参考にします。": [
+    "Choose the answers that best describe how you feel about {{activity}} and how much time you have. We take both into account when forming teams.",
+    "Pilih jawaban yang paling sesuai dengan motivasi Anda untuk {{activity}} dan waktu yang tersedia. Keduanya dipertimbangkan saat menyusun tim."
+  ],
+  "{{activity}}へのモチベーション": [
+    "Motivation",
+    "Motivasi"
+  ],
+  "「{{activity}}を楽しみにしており、がんばりたい」という言葉に、どのくらい同意できますか？": [
+    "How much do you agree with this statement? “I am looking forward to {{activity}} and want to do my best.”",
+    "Sejauh mana Anda setuju dengan pernyataan ini? “Saya menantikan {{activity}} dan ingin berusaha sebaik mungkin.”"
+  ],
+  "😃 同意できる": [
+    "😃 Agree",
+    "😃 Setuju"
+  ],
+  "🙂 やや同意できる": [
+    "🙂 Somewhat agree",
+    "🙂 Agak setuju"
+  ],
+  "😐 どちらともいえない": [
+    "😐 Neither agree nor disagree",
+    "😐 Netral"
+  ],
+  "😨 やや同意できない": [
+    "😨 Somewhat disagree",
+    "😨 Agak tidak setuju"
+  ],
+  "😱 同意できない": [
+    "😱 Disagree",
+    "😱 Tidak setuju"
+  ],
+  "{{activity}}に割ける時間": [
+    "Availability",
+    "Ketersediaan waktu"
+  ],
+  "所定の終了時刻は{{officialEnd}}です。活動が延びる場合、どのくらい遅くまで取り組めそうですか？": [
+    "The scheduled end time is {{officialEnd}}. Choose the option that best describes when you can finish if the activity runs long.",
+    "Waktu selesai yang dijadwalkan adalah {{officialEnd}}. Pilih waktu selesai yang paling sesuai dengan ketersediaan Anda jika kegiatan berlangsung lebih lama."
+  ],
+  "🦉 終了予定時刻より2時間以上遅くまで取り組める": [
+    "🦉 I can stay 2 hours or more past the scheduled end",
+    "🦉 Bisa tinggal 2 jam atau lebih setelah waktu selesai"
+  ],
+  "🦊 終了予定時刻より1時間半程度遅くまで取り組める": [
+    "🦊 I can stay about 1½ hours past the scheduled end",
+    "🦊 Bisa tinggal sekitar 1½ jam setelah waktu selesai"
+  ],
+  "🐶 終了予定時刻より30分程度までなら取り組める": [
+    "🐶 I can stay up to about 30 minutes past the scheduled end",
+    "🐶 Bisa tinggal hingga sekitar 30 menit setelah waktu selesai"
+  ],
+  "🐰 終了予定時刻の45分程度前までに終えたい": [
+    "🐰 I would like to finish about 45 minutes early",
+    "🐰 Ingin selesai sekitar 45 menit lebih awal"
+  ],
+  "🐔 終了予定時刻の1時間半程度前までに終えたい": [
+    "🐔 I would like to finish about 1½ hours early",
+    "🐔 Ingin selesai sekitar 1½ jam lebih awal"
+  ],
+  "入力方法": [
+    "How to Rate",
+    "Cara Memberi Penilaian"
+  ],
+  "同じ班で{{activity}}をすると仮定して、自分が気持ちよく学び、成果を上げられそうかを5段階で答えてください。普段の仲のよさと答えが違ってもかまいません。": [
+    "Imagine doing {{activity}} on the same team. Rate on a five-point scale how comfortably and effectively you think you could learn together. Your rating can differ from how close you are outside class.",
+    "Bayangkan Anda mengikuti {{activity}} dalam satu tim. Gunakan skala lima poin untuk menilai seberapa nyaman dan efektif Anda dapat belajar bersama. Penilaian boleh berbeda dari kedekatan Anda sehari-hari."
+  ],
+  "5 😃 よい／4 🙂 ややよい／3 😑 どちらでもない／2 😨 ややわるい／1 😱 わるい": [
+    "5 😃 Good / 4 🙂 Somewhat good / 3 😑 Neutral / 2 😨 Somewhat poor / 1 😱 Poor",
+    "5 😃 Baik / 4 🙂 Agak baik / 3 😑 Netral / 2 😨 Agak buruk / 1 😱 Buruk"
+  ],
+  "自分の欄や判断しにくい相手の欄は空けられます。空欄は{{blankScore}}として扱います。希望をできるだけ生かしますが、すべての希望に沿えるとは限りません。": [
+    "You may leave your own row, or anyone you are unsure about, blank. Blank ratings count as {{blankScore}}. We will consider your preferences, but may not be able to meet them all.",
+    "Anda boleh mengosongkan baris Anda sendiri atau baris mahasiswa yang sulit Anda nilai. Isian kosong dihitung sebagai {{blankScore}}. Preferensi Anda akan dipertimbangkan, tetapi tidak semuanya dapat dipenuhi."
+  ],
+  "1と2を付けるときの目安": [
+    "Guidance for Scores of 1 and 2",
+    "Panduan Nilai 1 dan 2"
+  ],
+  "1と2は合わせて名簿全体の{{lowScoreGuide}}程度までを目安にしてください。判断しにくい場合は空欄のまま進めます。": [
+    "As a guide, use scores of 1 and 2 combined for no more than about {{lowScoreGuide}} of the roster. Leave a row blank if you are unsure.",
+    "Sebagai panduan, gunakan nilai 1 dan 2 secara keseluruhan untuk paling banyak sekitar {{lowScoreGuide}} dari daftar. Kosongkan baris jika Anda ragu."
+  ],
+  "この後、名簿が{{ratingPageCount}}ページに分かれて続きます。": [
+    "The roster continues over {{ratingPageCount}} pages.",
+    "Daftar mahasiswa berikut dibagi menjadi {{ratingPageCount}} halaman."
+  ],
+  "組合せの意向 {{ratingPageIndex}}/{{ratingPageCount}}": [
+    "Team Preferences {{ratingPageIndex}}/{{ratingPageCount}}",
+    "Preferensi Tim {{ratingPageIndex}}/{{ratingPageCount}}"
+  ],
+  "{{groupTitle}}（学籍番号順）": [
+    "{{groupTitle}} (by student ID)",
+    "{{groupTitle}} (urut nomor induk)"
+  ],
+  "{{groupFirst}}〜{{groupLast}}人目": [
+    "Entries {{groupFirst}}–{{groupLast}}",
+    "Nomor {{groupFirst}}–{{groupLast}}"
+  ],
+  "1と2は合わせて全体の{{lowScoreGuide}}程度まで。空欄は{{blankScore}}として扱います。": [
+    "Use scores of 1 and 2 combined for no more than about {{lowScoreGuide}} of the roster. Blank ratings count as {{blankScore}}.",
+    "Gunakan nilai 1 dan 2 secara keseluruhan untuk paling banyak sekitar {{lowScoreGuide}} dari daftar. Isian kosong dihitung sebagai {{blankScore}}."
+  ],
+  "同じ班で{{activity}}をするとしたら？": [
+    "Team preference",
+    "Preferensi tim"
+  ],
+  "選択肢が端まで見えない場合は、画面を横向きにするか、表を左右にスクロールしてください。": [
+    "If some options are off-screen, turn your device sideways or scroll the table horizontally.",
+    "Jika ada pilihan yang tidak terlihat, putar perangkat ke posisi horizontal atau geser tabel ke samping."
+  ],
+  "間違ってませんか？": [
+    "Rating check",
+    "Cek penilaian"
+  ],
+  "5 😃（よい）と1 😱（わるい）を取り違えていませんか？": [
+    "Check that you have not confused 5 😃 (good) with 1 😱 (poor).",
+    "Pastikan Anda tidak tertukar antara 5 😃 (baik) dan 1 😱 (buruk)."
+  ],
+  "大丈夫です👍": [
+    "My ratings are correct 👍",
+    "Penilaian saya sudah benar 👍"
+  ],
+  "やり直します": [
+    "Review my ratings",
+    "Tinjau kembali penilaian"
+  ],
+  "送信": [
+    "Submit",
+    "Kirim"
+  ],
+  "［送信］をクリックして終了します。": [
+    "Select Submit to finish.",
+    "Pilih Kirim untuk menyelesaikan."
+  ],
+  "履修生": [
+    "Students",
+    "Mahasiswa"
+  ],
+  "所属するグループ": [
+    "Group",
+    "Kelompok"
+  ],
+  "自分が所属するグループを選んでください。": [
+    "Select the group you already belong to.",
+    "Pilih kelompok tempat Anda terdaftar."
+  ],
+  "グループ {{group}}": [
+    "Group {{group}}",
+    "Kelompok {{group}}"
+  ],
+  "グループ {{group}} の評価": [
+    "Rate Group {{group}}",
+    "Penilaian Kelompok {{group}}"
+  ],
+  "送信前の確認": [
+    "Check Before Submitting",
+    "Periksa Sebelum Mengirim"
+  ],
+  "実習": [
+    "practical class",
+    "praktikum"
+  ],
+  "［締切日時］": [
+    "[response deadline]",
+    "[batas pengisian]"
+  ],
+  "［所定の終了時刻］": [
+    "[scheduled end time]",
+    "[waktu selesai terjadwal]"
+  ],
+  "［保管期間］": [
+    "[retention period]",
+    "[masa penyimpanan]"
+  ],
+  "1〜2割": [
+    "10–20%",
+    "10–20%"
+  ],
+  "プレビュー。回答は送信・保存されません。": [
+    "Preview. Responses are neither submitted nor saved.",
+    "Pratinjau. Jawaban tidak dikirim atau disimpan."
+  ],
+  "（必須）": [
+    " (required)",
+    " (wajib)"
+  ],
+  "戻る": [
+    "Back",
+    "Kembali"
+  ],
+  "次へ": [
+    "Next",
+    "Berikutnya"
+  ],
+  "{{current}} / {{total}} ページ": [
+    "Page {{current}} / {{total}}",
+    "Halaman {{current}} / {{total}}"
+  ],
+  "プレビューを完了しました。": [
+    "Preview completed.",
+    "Pratinjau selesai."
+  ],
+  "必須の項目を選んでください。": [
+    "Select an answer for the required question.",
+    "Pilih jawaban untuk pertanyaan wajib."
+  ],
+  "回答者を対象の学内アカウントに限定し、メールアドレスの収集を「確認済み」に設定する。": [
+    "Restrict access to eligible institutional accounts and collect verified email addresses.",
+    "Batasi akses ke akun institusi yang berhak dan kumpulkan alamat email terverifikasi."
+  ],
+  "回答の編集、回答のコピー送信、結果の概要表示、回答の自動保存をオフにする。": [
+    "Turn off editing, response copies, results summaries, and automatic saving.",
+    "Nonaktifkan pengeditan, salinan jawaban, ringkasan hasil, dan penyimpanan otomatis."
+  ],
+  "複数回の新規回答を受け付けるため、「回答を1回に制限する」をオフにする。締切時に受付を停止する。": [
+    "Allow new submissions by turning off the one-response limit. Stop accepting responses at the deadline.",
+    "Izinkan pengiriman baru dengan menonaktifkan batas satu jawaban. Hentikan penerimaan saat batas waktu tiba."
+  ],
+  "公開前にテスト用の回答者で、送信後に回答を見返せないことと、最後の確認の両方の分岐を確認する。": [
+    "Before publishing, test both final-check paths and verify that respondents cannot revisit submitted answers.",
+    "Sebelum publikasi, uji kedua jalur konfirmasi akhir dan pastikan responden tidak dapat membuka kembali jawaban yang telah dikirim."
+  ],
+  "【ラジオボタンのグリッド・任意回答】": [
+    "[Multiple-choice grid · optional]",
+    "[Kisi pilihan ganda · opsional]"
+  ],
+  "【列】": [
+    "[Columns]",
+    "[Kolom]"
+  ],
+  "【行】": [
+    "[Rows]",
+    "[Baris]"
+  ],
+  "【単一選択・必須】": [
+    "[Multiple choice · required]",
+    "[Pilihan ganda · wajib]"
+  ],
+  "【単一選択・任意】": [
+    "[Multiple choice · optional]",
+    "[Pilihan ganda · opsional]"
+  ],
+  "【このセクションの後】": [
+    "[After this section]",
+    "[Setelah bagian ini]"
+  ],
+  "【公開前の設定】": [
+    "[Before publishing]",
+    "[Sebelum publikasi]"
+  ],
+  "フォームの編集URL": [
+    "Form edit URL",
+    "URL edit formulir"
+  ]
+}

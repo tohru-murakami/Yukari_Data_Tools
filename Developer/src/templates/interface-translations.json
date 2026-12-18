@@ -1,0 +1,830 @@
+{
+  "作業の選択": [
+    "Workflow",
+    "Alur kerja"
+  ],
+  "学生名簿": [
+    "Student roster",
+    "Daftar mahasiswa"
+  ],
+  "フォーム準備": [
+    "Form setup",
+    "Persiapan formulir"
+  ],
+  "回答の変換": [
+    "Convert responses",
+    "Konversi jawaban"
+  ],
+  "結果の復元": [
+    "Restore results",
+    "Pemulihan hasil"
+  ],
+  "1. 学生名簿": [
+    "1. Student roster",
+    "1. Daftar mahasiswa"
+  ],
+  "2. フォーム準備": [
+    "2. Form setup",
+    "2. Persiapan formulir"
+  ],
+  "3. 回答の変換": [
+    "3. Convert responses",
+    "3. Konversi jawaban"
+  ],
+  "4. 結果の復元": [
+    "4. Restore results",
+    "4. Pemulihan hasil"
+  ],
+  "名簿CSVのドロップ領域": [
+    "Roster CSV drop area",
+    "Area untuk CSV daftar mahasiswa"
+  ],
+  "名簿CSVをここにドラッグ＆ドロップ": [
+    "Drop the roster CSV here",
+    "Seret dan lepas CSV daftar mahasiswa di sini"
+  ],
+  "UTF-8のCSV。必須列は studentID（学籍番号）、name（氏名）、userName（認証済みユーザー名）です。": [
+    "Use a UTF-8 CSV with studentID, name, and userName (verified account identifier).",
+    "Gunakan CSV UTF-8 dengan kolom studentID, name, dan userName (identitas akun terverifikasi)."
+  ],
+  "元名簿テンプレートをダウンロード": [
+    "Download roster template",
+    "Unduh templat daftar mahasiswa"
+  ],
+  "クリア": [
+    "Clear",
+    "Hapus pilihan"
+  ],
+  "架空名簿で試す": [
+    "Try the sample roster",
+    "Coba daftar contoh"
+  ],
+  "ファイルを選択": [
+    "Choose file",
+    "Pilih berkas"
+  ],
+  "確定名簿CSVを、フォーム準備・回答の変換・結果の復元に使います。": [
+    "Use the coded roster CSV for form setup, response conversion, and result restoration.",
+    "Gunakan CSV daftar berkode untuk menyiapkan formulir, mengonversi jawaban, dan memulihkan hasil."
+  ],
+  "学生コードの割付": [
+    "Student code assignment",
+    "Pemberian kode mahasiswa"
+  ],
+  "学籍番号順": [
+    "By student ID",
+    "Urut nomor induk"
+  ],
+  "ランダム": [
+    "Random",
+    "Acak"
+  ],
+  "確定名簿のコードを引き継ぐ": [
+    "Keep existing codes",
+    "Gunakan kode yang sudah ada"
+  ],
+  "学生コードを振り直す": [
+    "Reassign codes",
+    "Acak ulang kode"
+  ],
+  "学生名簿の一覧": [
+    "Roster preview",
+    "Pratinjau daftar mahasiswa"
+  ],
+  "確定名簿を保存": [
+    "Save coded roster",
+    "Simpan daftar berkode"
+  ],
+  "属性による相性調整": [
+    "Compatibility adjustments",
+    "Penyesuaian kecocokan"
+  ],
+  "plus・minus の各列で、値が1の学生が対象です。": [
+    "Students marked 1 in the plus or minus column are included in the corresponding adjustment.",
+    "Mahasiswa bernilai 1 pada kolom plus atau minus disertakan dalam penyesuaian terkait."
+  ],
+  "フォーム用確定名簿CSV": [
+    "Coded roster CSV for the form",
+    "CSV daftar berkode untuk formulir"
+  ],
+  "確定名簿CSVをここにドラッグ＆ドロップ": [
+    "Drop the coded roster CSV here",
+    "Seret dan lepas CSV daftar berkode di sini"
+  ],
+  "確定名簿CSVを選択": [
+    "Choose coded roster CSV",
+    "Pilih CSV daftar berkode"
+  ],
+  "設定JSONを書き出す": [
+    "Export settings JSON",
+    "Ekspor JSON pengaturan"
+  ],
+  "設定JSONのドロップ領域": [
+    "Settings JSON drop area",
+    "Area untuk JSON pengaturan"
+  ],
+  "保存した設定JSONをここにドラッグ＆ドロップ": [
+    "Drop a saved settings JSON here",
+    "Seret dan lepas JSON pengaturan di sini"
+  ],
+  "プレビューを開く": [
+    "Open preview",
+    "Buka pratinjau"
+  ],
+  "フォーム作成用の書き出し": [
+    "Form exports",
+    "Ekspor formulir"
+  ],
+  "原稿には名簿の短縮表示が含まれます。Apps Scriptで作ったフォームは、編集画面で認証と回答の閲覧設定を確認してから公開してください。": [
+    "The draft includes the roster display labels. Before publishing an Apps Script form, check sign-in and response visibility settings in the form editor.",
+    "Draf memuat label dari daftar mahasiswa. Sebelum memublikasikan formulir dari Apps Script, periksa pengaturan login dan visibilitas jawaban di editor formulir."
+  ],
+  "手作業用の原稿を保存": [
+    "Save form draft",
+    "Simpan draf formulir"
+  ],
+  "Googleフォーム用スクリプトを保存": [
+    "Save Google Forms script",
+    "Simpan skrip Google Forms"
+  ],
+  "回答CSVのドロップ領域": [
+    "Response CSV drop area",
+    "Area untuk CSV jawaban"
+  ],
+  "回答CSVをここにドラッグ＆ドロップ": [
+    "Drop the response CSV here",
+    "Seret dan lepas CSV jawaban di sini"
+  ],
+  "回答のタイムゾーン": [
+    "Response time zone",
+    "Zona waktu jawaban"
+  ],
+  "日本時間（UTC+9）": [
+    "Japan time (UTC+9)",
+    "Waktu Jepang (UTC+9)"
+  ],
+  "インドネシア西部時間（WIB、UTC+7）": [
+    "Western Indonesian Time (WIB, UTC+7)",
+    "Waktu Indonesia Barat (WIB, UTC+7)"
+  ],
+  "回答CSVの日付形式": [
+    "Response CSV date format",
+    "Format tanggal CSV jawaban"
+  ],
+  "年／月／日": [
+    "Year/month/day",
+    "Tahun/bulan/hari"
+  ],
+  "日／月／年（年／月／日も読めます）": [
+    "Day/month/year (also accepts year/month/day)",
+    "Hari/bulan/tahun (juga menerima tahun/bulan/hari)"
+  ],
+  "回答締切（選択したタイムゾーン、任意）": [
+    "Response deadline (optional, in the selected time zone)",
+    "Batas pengisian (opsional, sesuai zona waktu terpilih)"
+  ],
+  "締切を空欄にすると、CSV内の全期間が対象です。複数回答は対象期間内の最新を採用します。": [
+    "Leave the deadline blank to use the full date range. Only the latest response in range is used for each student.",
+    "Kosongkan batas pengisian untuk memakai seluruh rentang tanggal. Hanya jawaban terbaru dalam rentang yang dipakai untuk setiap mahasiswa."
+  ],
+  "Yukari 3用CSVを保存": [
+    "Save Yukari 3 CSV",
+    "Simpan CSV untuk Yukari 3"
+  ],
+  "グループ別のYukari 3用CSV": [
+    "Yukari 3 CSV files by group",
+    "CSV untuk Yukari 3 per kelompok"
+  ],
+  "Yukari 3で保存した結果と、その編成で使った確定名簿を読み込んでください。グループ別の結果は1グループずつ選びます。以前のコード表も使えます。": [
+    "Load the Yukari 3 results and the coded roster used to form the teams. Load results for one group at a time. Older code tables are also accepted.",
+    "Muat hasil Yukari 3 dan daftar berkode yang digunakan untuk menyusun tim. Muat hasil satu kelompok pada satu waktu. Tabel kode lama juga dapat digunakan."
+  ],
+  "班編成結果CSV": [
+    "Team assignment results CSV",
+    "CSV hasil penyusunan tim"
+  ],
+  "班編成結果CSVをここにドラッグ＆ドロップ": [
+    "Drop the team assignment CSV here",
+    "Seret dan lepas CSV hasil penyusunan tim di sini"
+  ],
+  "結果CSVを選択": [
+    "Choose results CSV",
+    "Pilih CSV hasil"
+  ],
+  "確定名簿CSV": [
+    "Coded roster CSV",
+    "CSV daftar berkode"
+  ],
+  "名簿CSVを選択": [
+    "Choose roster CSV",
+    "Pilih CSV daftar mahasiswa"
+  ],
+  "採用する候補": [
+    "Candidate to use",
+    "Kandidat yang dipilih"
+  ],
+  "復元した名簿のプレビュー": [
+    "Restored roster preview",
+    "Pratinjau daftar hasil"
+  ],
+  "班名簿CSVを保存": [
+    "Save team roster CSV",
+    "Simpan CSV daftar tim"
+  ],
+  "画面の言語": [
+    "Interface language",
+    "Bahasa antarmuka"
+  ],
+  "フォームの言語": [
+    "Form language",
+    "Bahasa formulir"
+  ],
+  "授業・活動名": [
+    "Course or activity",
+    "Mata kuliah atau kegiatan"
+  ],
+  "回答締切": [
+    "Response deadline",
+    "Batas pengisian"
+  ],
+  "所定の終了時刻": [
+    "Scheduled end time",
+    "Waktu selesai terjadwal"
+  ],
+  "班の標準人数": [
+    "Standard team size",
+    "Jumlah anggota tim standar"
+  ],
+  "保管期間": [
+    "Retention period",
+    "Masa penyimpanan"
+  ],
+  "評価ページ1枚あたりの人数": [
+    "Students per rating page",
+    "Jumlah mahasiswa per halaman penilaian"
+  ],
+  "空欄の評価値": [
+    "Score for blank ratings",
+    "Nilai untuk isian kosong"
+  ],
+  "評価1・2の割合の目安": [
+    "Suggested share of scores 1 and 2",
+    "Panduan proporsi nilai 1 dan 2"
+  ],
+  "回答日時": [
+    "Timestamp",
+    "Stempel waktu"
+  ],
+  "回答者ユーザー名": [
+    "Respondent account",
+    "Akun responden"
+  ],
+  "モチベーション": [
+    "Motivation",
+    "Motivasi"
+  ],
+  "時間の余裕": [
+    "Availability",
+    "Ketersediaan waktu"
+  ],
+  "所属グループ": [
+    "Group",
+    "Kelompok"
+  ],
+  "列を選択": [
+    "Select column",
+    "Pilih kolom"
+  ],
+  "読み込み中…": [
+    "Loading…",
+    "Memuat…"
+  ],
+  "確定名簿CSVを読み込んでください。": [
+    "Load a coded roster CSV.",
+    "Muat CSV daftar berkode."
+  ],
+  "設定を自動保存しました。": [
+    "Settings saved automatically.",
+    "Pengaturan disimpan otomatis."
+  ],
+  "プレビューを新しいタブに表示しました。": [
+    "Preview opened in a new tab.",
+    "Pratinjau dibuka di tab baru."
+  ],
+  "CSVに「{{0}}」列がありません。": [
+    "The CSV is missing the “{{0}}” column.",
+    "Kolom “{{0}}” tidak ada dalam CSV."
+  ],
+  "CSVの1行目に空欄または重複した列名があります。": [
+    "The CSV header contains a blank or duplicate column name.",
+    "Baris judul CSV berisi nama kolom kosong atau ganda."
+  ],
+  "CSVの{{0}}行目、{{1}}列目の引用符が閉じていません。": [
+    "An opening quote is not closed at row {{0}}, column {{1}}.",
+    "Tanda kutip belum ditutup pada baris {{0}}, kolom {{1}}."
+  ],
+  "CSVの{{0}}行目、{{1}}列目の引用符を確認してください。": [
+    "Check the quotes at CSV row {{0}}, column {{1}}.",
+    "Periksa tanda kutip pada baris {{0}}, kolom {{1}} CSV."
+  ],
+  "CSVの{{0}}行目、{{1}}列目の選択肢を判定できません。": [
+    "Unrecognized answer at CSV row {{0}}, column {{1}}.",
+    "Jawaban pada baris {{0}}, kolom {{1}} CSV tidak dikenali."
+  ],
+  "CSVの{{0}}行目と同じ最新日時に異なる回答があります。元の回答を確認してください。": [
+    "Different responses share the latest timestamp at CSV row {{0}}. Check the original submissions.",
+    "Beberapa jawaban berbeda memiliki waktu terbaru yang sama pada baris {{0}} CSV. Periksa pengiriman asli."
+  ],
+  "CSVの{{0}}行目の列数が見出しと一致しません。": [
+    "CSV row {{0}} has a different number of columns from the header.",
+    "Jumlah kolom pada baris {{0}} CSV tidak sama dengan jumlah judul kolom."
+  ],
+  "CSVの{{0}}行目の回答日時を読み取れません。": [
+    "Cannot read the timestamp at CSV row {{0}}. Check the selected date format.",
+    "Waktu pada baris {{0}} CSV tidak dapat dibaca. Periksa format tanggal yang dipilih."
+  ],
+  "CSVの{{0}}行目：名簿は {{1}}、回答は {{2}}": [
+    "CSV row {{0}}: roster {{1}}, response {{2}}",
+    "Baris {{0}} CSV: daftar {{1}}, jawaban {{2}}"
+  ],
+  "CSVの見出しに重複があります。": [
+    "The CSV contains duplicate headers.",
+    "Ada judul kolom ganda dalam CSV."
+  ],
+  "CSVを1ファイルずつ読み込んでください。": [
+    "Load one CSV at a time.",
+    "Muat satu CSV pada satu waktu."
+  ],
+  "CSVを1ファイルずつ選んでください。": [
+    "Choose one CSV at a time.",
+    "Pilih satu CSV pada satu waktu."
+  ],
+  "Googleフォームから取得したCSVを選んでください。": [
+    "Choose a CSV exported from Google Forms.",
+    "Pilih CSV yang diekspor dari Google Forms."
+  ],
+  "\nほか{{0}}件": [
+    "\n{{0}} more issues",
+    "\n{{0}} masalah lainnya"
+  ],
+  "\n採用できる回答がありません。": [
+    "\nNo eligible responses were found.",
+    "\nTidak ada jawaban yang memenuhi syarat."
+  ],
+  "class は1ファイルにつき1種類にしてください。": [
+    "Use only one class identifier per file.",
+    "Gunakan satu identitas kelas per berkas."
+  ],
+  "code と shortDisplay が入った確定名簿CSVを選んでください。": [
+    "Choose a coded roster CSV containing code and shortDisplay.",
+    "Pilih CSV daftar berkode yang berisi code dan shortDisplay."
+  ],
+  "{{0}} のCSVを保存": [
+    "Save CSV for {{0}}",
+    "Simpan CSV untuk {{0}}"
+  ],
+  "{{0}}{{1}}{{2}} — {{3}}人を読み込みました。\n{{4}}": [
+    "{{0}}{{1}}{{2}} — {{3}} students loaded.\n{{4}}",
+    "{{0}}{{1}}{{2}} — {{3}} mahasiswa dimuat.\n{{4}}"
+  ],
+  "{{0}}{{1}}{{2}}・{{3}}人を照合しました。": [
+    "{{0}}{{1}} {{2}} · {{3}} students matched.",
+    "{{0}}{{1}} {{2}} · {{3}} mahasiswa cocok."
+  ],
+  "{{0}}が{{1}}行目と重複しています。": [
+    "{{0}} duplicates row {{1}}.",
+    "{{0}} sama dengan baris {{1}}."
+  ],
+  "{{0}}が空欄です。": [
+    "{{0}} is blank.",
+    "{{0}} kosong."
+  ],
+  "{{0}}に有効な整数を入力してください。": [
+    "Enter a valid integer for {{0}}.",
+    "Masukkan bilangan bulat yang valid untuk {{0}}."
+  ],
+  "{{0}}のうち{{1}}人が班編成結果にいません。同じ割付のファイルを確認してください。": [
+    "{{1}} students from {{0}} are missing in the result. Check that the files use the same code assignment.",
+    "{{1}} mahasiswa dari {{0}} tidak ada dalam hasil. Periksa apakah kedua berkas memakai kode yang sama."
+  ],
+  "{{0}}の正規表現": [
+    "Regular expression for {{0}}",
+    "Ekspresi reguler untuk {{0}}"
+  ],
+  "{{0}}を入力してください。": [
+    "Enter {{0}}.",
+    "Masukkan {{0}}."
+  ],
+  "{{0}}を書き出しました。": [
+    "Exported {{0}}.",
+    "{{0}} telah diekspor."
+  ],
+  "{{0}}リストを保存": [
+    "Save {{0}} list",
+    "Simpan daftar {{0}}"
+  ],
+  "{{0}}人・{{1}}ペア": [
+    "{{0}} students · {{1}} pairs",
+    "{{0}} mahasiswa · {{1}} pasangan"
+  ],
+  "{{0}}行目「{{1}}」": [
+    "Row {{0}}, “{{1}}”",
+    "Baris {{0}}, “{{1}}”"
+  ],
+  "{{0}}行目「{{1}}」は0、1、または空欄にしてください。": [
+    "Use 0, 1, or blank in row {{0}}, “{{1}}”.",
+    "Gunakan 0, 1, atau kosong pada baris {{0}}, “{{1}}”."
+  ],
+  "{{0}}行目の列数は{{1}}です。ヘッダーの{{2}}列と一致させてください。": [
+    "Row {{0}} has {{1}} columns. It must match the {{2}} headers.",
+    "Baris {{0}} memiliki {{1}} kolom. Jumlahnya harus sama dengan {{2}} judul kolom."
+  ],
+  "、クラス {{0}}": [
+    ", class {{0}}",
+    ", kelas {{0}}"
+  ],
+  "「フォーム準備」または「学生名簿」で、フォーム作成時の確定名簿を読み込んでください。": [
+    "Load the coded roster used to create the form in Form setup or Student roster.",
+    "Muat daftar berkode yang dipakai untuk membuat formulir melalui Persiapan formulir atau Daftar mahasiswa."
+  ],
+  "ほか": [
+    "more",
+    "lainnya"
+  ],
+  " ほか": [
+    " more",
+    " lainnya"
+  ],
+  "クラス {{0}}": [
+    "Class {{0}}",
+    "Kelas {{0}}"
+  ],
+  "クラス {{0}}\n": [
+    "Class {{0}}\n",
+    "Kelas {{0}}\n"
+  ],
+  "グループ {{0}}": [
+    "Group {{0}}",
+    "Kelompok {{0}}"
+  ],
+  "グループ {{0}} は{{1}}人です。10人の名簿を読み込んでください。": [
+    "Group {{0}} has {{1}} students. A group must contain 10 students.",
+    "Kelompok {{0}} berisi {{1}} mahasiswa. Satu kelompok harus berisi 10 mahasiswa."
+  ],
+  "グループ {{0}}　採用 {{1}}人・未回答扱い {{2}}人": [
+    "Group {{0}} · {{1}} accepted · {{2}} without an eligible response",
+    "Kelompok {{0}} · {{1}} diterima · {{2}} tanpa jawaban yang memenuhi syarat"
+  ],
+  "グループ内回答型　{{0}}グループ{{1}}\n": [
+    "Group-based survey · {{0}} groups{{1}}\n",
+    "Survei per kelompok · {{0}} kelompok{{1}}\n"
+  ],
+  "グループ別": [
+    "By group",
+    "Per kelompok"
+  ],
+  "グループ未指定の学生が{{0}}人います。名簿の group 列を確認してください。": [
+    "{{0}} students have no group. Check the roster’s group column.",
+    "{{0}} mahasiswa belum memiliki kelompok. Periksa kolom group pada daftar."
+  ],
+  "コピー": [
+    "Copy",
+    "Salin"
+  ],
+  "コピーしました。": [
+    "Copied.",
+    "Disalin."
+  ],
+  "チーム": [
+    "teams",
+    "tim"
+  ],
+  "ブラウザに自動保存できません。設定JSONは保存できます。": [
+    "The browser cannot save settings automatically. You can export the settings JSON.",
+    "Peramban tidak dapat menyimpan pengaturan otomatis. Anda dapat mengekspor JSON pengaturan."
+  ],
+  "プラス調整（促進）": [
+    "Positive adjustment",
+    "Penyesuaian positif"
+  ],
+  "マイナス調整（抑制）": [
+    "Negative adjustment",
+    "Penyesuaian negatif"
+  ],
+  "・所属グループ": [
+    " and group",
+    " dan kelompok"
+  ],
+  "使用する名簿 {{0}}（{{1}}人{{2}}）": [
+    "Roster in use: {{0}} ({{1}} students{{2}})",
+    "Daftar yang digunakan: {{0}} ({{1}} mahasiswa{{2}})"
+  ],
+  "使用する名簿 {{0}}（{{1}}人・{{2}}）": [
+    "Roster in use: {{0}} ({{1}} students · {{2}})",
+    "Daftar yang digunakan: {{0}} ({{1}} mahasiswa · {{2}})"
+  ],
+  "保存する候補を選んでください。": [
+    "Choose a candidate to save.",
+    "Pilih kandidat yang akan disimpan."
+  ],
+  "保存済みの学生コードを引き継ぎました。": [
+    "Existing student codes were kept.",
+    "Kode mahasiswa yang sudah ada dipertahankan."
+  ],
+  "保存済みの設定を読み込めませんでした。": [
+    "Could not load saved settings.",
+    "Pengaturan tersimpan tidak dapat dimuat."
+  ],
+  "候補 {{0}}": [
+    "Candidate {{0}}",
+    "Kandidat {{0}}"
+  ],
+  "単一クラス（所属グループの指定は不要）": [
+    "Single class (no group column needed)",
+    "Satu kelas (kolom kelompok tidak diperlukan)"
+  ],
+  "名簿が空です。": [
+    "The roster is empty.",
+    "Daftar mahasiswa kosong."
+  ],
+  "名簿と一致する評価列がない学生が{{0}}人います（{{1}}）。": [
+    "{{0}} students have no matching rating column ({{1}}).",
+    "Tidak ada kolom penilaian yang cocok untuk {{0}} mahasiswa ({{1}})."
+  ],
+  "名簿にない評価列があります（CSVの{{0}}列目）。": [
+    "CSV column {{0}} contains a rating for someone not on the roster.",
+    "Kolom {{0}} CSV berisi penilaian untuk mahasiswa yang tidak ada dalam daftar."
+  ],
+  "名簿に学生の行がありません。": [
+    "There are no student rows in the roster.",
+    "Tidak ada baris mahasiswa dalam daftar."
+  ],
+  "名簿の短縮表示に重複があります。": [
+    "The roster contains duplicate display labels.",
+    "Daftar mahasiswa memuat label tampilan ganda."
+  ],
+  "名簿をUTF-8のCSVとして保存してください。": [
+    "Save the roster as a UTF-8 CSV.",
+    "Simpan daftar sebagai CSV UTF-8."
+  ],
+  "名簿を読み込めませんでした。": [
+    "Could not load the roster.",
+    "Daftar mahasiswa tidak dapat dimuat."
+  ],
+  "回答CSVを読み込めませんでした。 {{0}}": [
+    "Could not load the response CSV. {{0}}",
+    "CSV jawaban tidak dapat dimuat. {{0}}"
+  ],
+  "回答日時・ユーザー名・モチベーション・時間{{0}}の列をそれぞれ指定してください。": [
+    "Select separate columns for timestamp, account, motivation, availability{{0}}.",
+    "Pilih kolom terpisah untuk waktu, akun, motivasi, ketersediaan waktu{{0}}."
+  ],
+  "学生{{0}}人目の「code」が空欄か、形式が正しくありません。": [
+    "Student {{0}} has a blank or invalid code.",
+    "Kode mahasiswa ke-{{0}} kosong atau tidak valid."
+  ],
+  "学生{{0}}人目の「code」が重複しています。": [
+    "Student {{0}} has a duplicate code.",
+    "Kode mahasiswa ke-{{0}} ganda."
+  ],
+  "学生{{0}}人目の「group」に I・O を除く英大文字1字を指定してください。": [
+    "Use one uppercase letter other than I or O for student {{0}}’s group.",
+    "Gunakan satu huruf kapital selain I atau O untuk group mahasiswa ke-{{0}}."
+  ],
+  "学生コード": [
+    "Student code",
+    "Kode mahasiswa"
+  ],
+  "学生コード {{0}} が班編成結果に複数回あります。": [
+    "Student code {{0}} appears more than once in the team results.",
+    "Kode mahasiswa {{0}} muncul lebih dari sekali dalam hasil pembagian tim."
+  ],
+  "学生コードの割付基準日（日本時間） {{0}}": [
+    "Code assignment date (Japan time): {{0}}",
+    "Tanggal pemberian kode (waktu Jepang): {{0}}"
+  ],
+  "学生コードを振り直しました（{{0}}回目）。両方のCSVを保存し直してください。": [
+    "Codes reassigned (round {{0}}). Save the CSV files again.",
+    "Kode diacak ulang (putaran {{0}}). Simpan ulang berkas CSV."
+  ],
+  "学籍番号": [
+    "Student ID",
+    "Nomor induk"
+  ],
+  "学籍番号順に学生コードを割り付けました。": [
+    "Codes assigned in student ID order.",
+    "Kode diberikan menurut urutan nomor induk."
+  ],
+  "対象が2人未満です。": [
+    "Fewer than two eligible students.",
+    "Kurang dari dua mahasiswa yang memenuhi syarat."
+  ],
+  "必須列「{{0}}」がありません。": [
+    "The required “{{0}}” column is missing.",
+    "Kolom wajib “{{0}}” tidak ada."
+  ],
+  "所属グループの列を選んでください。単一クラスの回答を変換する場合は、その確定名簿を読み込んでください。「フォーム準備」で別の名簿を指定している場合は、そこでクリアできます。": [
+    "Select the group column. For a single class, load its coded roster. Clear any other roster selected in Form setup.",
+    "Pilih kolom kelompok. Untuk satu kelas, muat daftar berkodenya. Hapus pilihan daftar lain di Persiapan formulir."
+  ],
+  "所属グループ不一致 {{0}}件（未回答扱い）": [
+    "{{0}} group mismatches (counted as no response)",
+    "{{0}} kelompok tidak cocok (dianggap tanpa jawaban)"
+  ],
+  "採用 {{0}}人・未回答扱い {{1}}人": [
+    "{{0}} accepted · {{1}} without an eligible response",
+    "{{0}} diterima · {{1}} tanpa jawaban yang memenuhi syarat"
+  ],
+  "新しいタブを開けませんでした。ブラウザの設定を確認してください。": [
+    "Could not open a new tab. Check your browser settings.",
+    "Tab baru tidak dapat dibuka. Periksa pengaturan peramban."
+  ],
+  "未照合のCSV行（除外） {{0}}{{1}}": [
+    "Unmatched CSV rows (excluded): {{0}}{{1}}",
+    "Baris CSV yang tidak cocok (dikecualikan): {{0}}{{1}}"
+  ],
+  "正規表現": [
+    "Regular expression",
+    "Ekspresi reguler"
+  ],
+  "氏名": [
+    "Name",
+    "Nama"
+  ],
+  "班": [
+    "teams",
+    "tim"
+  ],
+  "班 {{0}} の学生コード {{1}} が確定名簿にありません。": [
+    "Student code {{1}} in team {{0}} is absent from the coded roster.",
+    "Kode mahasiswa {{1}} pada tim {{0}} tidak ada dalam daftar berkode."
+  ],
+  "班番号 {{0}} が重複しています。": [
+    "Team number {{0}} is duplicated.",
+    "Nomor tim {{0}} muncul lebih dari sekali."
+  ],
+  "班編成結果CSVと、その割付で保存した確定名簿CSVを読み込んでください。": [
+    "Load the team results and the coded roster used for that assignment.",
+    "Muat hasil pembagian tim dan daftar berkode yang dipakai untuk pembagian tersebut."
+  ],
+  "班編成結果には、同じグループの学生だけを含めてください。": [
+    "The result must contain students from a single group.",
+    "Hasil harus berisi mahasiswa dari satu kelompok saja."
+  ],
+  "班編成結果に班がありません。": [
+    "The result contains no teams.",
+    "Tidak ada tim dalam hasil."
+  ],
+  "班編成結果の{{0}}行目で、班の人数と学生コードが一致しません。": [
+    "The team size and number of student codes differ at result row {{0}}.",
+    "Ukuran tim dan jumlah kode mahasiswa berbeda pada baris {{0}} hasil."
+  ],
+  "班編成結果の{{0}}行目の候補番号または班番号が正しくありません。": [
+    "The candidate or team number is invalid at result row {{0}}.",
+    "Nomor kandidat atau tim tidak valid pada baris {{0}} hasil."
+  ],
+  "班編成結果の{{0}}行目の列数が一致しません。": [
+    "The number of columns differs at result row {{0}}.",
+    "Jumlah kolom berbeda pada baris {{0}} hasil."
+  ],
+  "確定名簿": [
+    "coded roster",
+    "daftar berkode"
+  ],
+  "確定名簿CSVを1ファイルずつ読み込んでください。": [
+    "Load one coded roster CSV at a time.",
+    "Muat satu CSV daftar berkode pada satu waktu."
+  ],
+  "確定名簿CSVを読み込むか、「学生名簿」タブで名簿を読み込んでください。": [
+    "Load a coded roster CSV here or load a roster in Student roster.",
+    "Muat CSV daftar berkode di sini atau muat daftar melalui Daftar mahasiswa."
+  ],
+  "確定名簿に shortDisplay 列がありません。": [
+    "The coded roster is missing the shortDisplay column.",
+    "Kolom shortDisplay tidak ada dalam daftar berkode."
+  ],
+  "確定名簿に学生がいません。": [
+    "The coded roster contains no students.",
+    "Daftar berkode tidak memuat mahasiswa."
+  ],
+  "確定名簿に所属グループが未指定の学生がいます。": [
+    "Some students in the coded roster have no group.",
+    "Beberapa mahasiswa pada daftar berkode belum memiliki kelompok."
+  ],
+  "確定名簿の{{0}}行目に重複があります。": [
+    "Coded roster row {{0}} contains a duplicate.",
+    "Ada data ganda pada baris {{0}} daftar berkode."
+  ],
+  "確定名簿の{{0}}行目のコード・学籍番号・氏名を確認してください。": [
+    "Check the code, student ID, and name at coded roster row {{0}}.",
+    "Periksa kode, nomor induk, dan nama pada baris {{0}} daftar berkode."
+  ],
+  "確定名簿を読み込んでいます…": [
+    "Loading coded roster…",
+    "Memuat daftar berkode…"
+  ],
+  "確定名簿を読み込んでから変換してください。": [
+    "Load a coded roster before converting responses.",
+    "Muat daftar berkode sebelum mengonversi jawaban."
+  ],
+  "空欄": [
+    "blank",
+    "kosong"
+  ],
+  "締切日時を確認してください。": [
+    "Check the response deadline.",
+    "Periksa batas waktu pengisian."
+  ],
+  "設定JSONの形式を確認してください。": [
+    "Check the settings JSON format.",
+    "Periksa format JSON pengaturan."
+  ],
+  "設定JSONの項目を確認してください。": [
+    "Check the fields in the settings JSON.",
+    "Periksa isian dalam JSON pengaturan."
+  ],
+  "設定JSONは1ファイルずつ読み込んでください。": [
+    "Load one settings JSON at a time.",
+    "Muat satu JSON pengaturan pada satu waktu."
+  ],
+  "設定を入力してください。有効な値がそろうと自動保存します。": [
+    "Enter valid settings to save them automatically.",
+    "Masukkan pengaturan yang valid agar tersimpan otomatis."
+  ],
+  "設定を読み込めませんでした。 {{0}}": [
+    "Could not load settings. {{0}}",
+    "Pengaturan tidak dapat dimuat. {{0}}"
+  ],
+  "評価列が重複しています（{{0}}）。": [
+    "Duplicate rating column ({{0}}).",
+    "Kolom penilaian ganda ({{0}})."
+  ],
+  "読み込めませんでした。 {{0}}": [
+    "Could not load the file. {{0}}",
+    "Berkas tidak dapat dimuat. {{0}}"
+  ],
+  "読み込めませんでした。 {{0}} {{1}}": [
+    "Could not load the file. {{0}} {{1}}",
+    "Berkas tidak dapat dimuat. {{0}} {{1}}"
+  ],
+  "調整対象はありません。": [
+    "No eligible students for adjustment.",
+    "Tidak ada mahasiswa yang memenuhi syarat untuk penyesuaian."
+  ],
+  "選択した正規表現をコピーしてください。": [
+    "Copy the selected regular expression.",
+    "Salin ekspresi reguler yang dipilih."
+  ],
+  "選択してください": [
+    "Select a candidate",
+    "Pilih kandidat"
+  ],
+  "重複で除外 {{0}}件・締切後 {{1}}件・名簿との未照合 {{2}}件": [
+    "Duplicates excluded: {{0}} · After deadline: {{1}} · Unmatched: {{2}}",
+    "Duplikat dikecualikan: {{0}} · Setelah batas waktu: {{1}} · Tidak cocok: {{2}}"
+  ],
+  "（グループ未指定あり）": [
+    " (some students have no group)",
+    " (ada mahasiswa tanpa kelompok)"
+  ],
+  "架空名簿": [
+    "Sample roster",
+    "Daftar contoh"
+  ],
+  "クラス": [
+    "Class",
+    "Kelas"
+  ],
+  "グループ": [
+    "Group",
+    "Kelompok"
+  ],
+  "班番号": [
+    "Team number",
+    "Nomor tim"
+  ],
+  "空欄には既定値を使います。": [
+    "Blank fields use the default values.",
+    "Kolom kosong menggunakan nilai bawaan."
+  ],
+  "カレンダー": [
+    "Calendar",
+    "Kalender"
+  ],
+  "前の月": [
+    "Previous month",
+    "Bulan sebelumnya"
+  ],
+  "次の月": [
+    "Next month",
+    "Bulan berikutnya"
+  ],
+  "削除": [
+    "Clear",
+    "Hapus"
+  ],
+  "今日": [
+    "Today",
+    "Hari ini"
+  ]
+}
