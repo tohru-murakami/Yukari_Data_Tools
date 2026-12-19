@@ -2,6 +2,8 @@
 
 [日本語](Google_Forms_Guide_JA.md) · English · [Bahasa Indonesia](Google_Forms_Guide_ID.md)
 
+The questionnaire incorporates principles of behavioral design informed by more than a decade of practical experience. Visual cues, including emojis, are deliberately used to guide respondents intuitively and reduce response errors, rather than as decoration. For more on the design rationale, see the [Yukari 3 Questionnaire Design Guide](https://github.com/tohru-murakami/Yukari_Code_3/blob/main/Manuals/Questionnaire_Guide_EN.md).
+
 ## Prepare the survey
 
 1. Open **2. Form setup** in Yukari Data Tools.

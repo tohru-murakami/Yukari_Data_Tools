@@ -2,6 +2,8 @@
 
 単一クラスとグループ別のどちらにも使える手順です。フォームを作る方法をA・Bから選び、作成後は共通の「C. 公開前の設定と確認」に進みます。
 
+このアンケートは、10年以上にわたる実践経験に基づき、回答者が直感的に操作し、回答の誤りを避けられるように設計されています。絵文字も装飾ではなく、こうした行動デザイン（behavioral design）の一環として意図的に採用した視覚的な手がかりです。 詳しくは[Yukari 3のアンケート設計ガイド](https://github.com/tohru-murakami/Yukari_Code_3/blob/main/Manuals/Questionnaire_Guide_JA.md)をご覧ください。
+
 ## 事前準備
 
 1. Yukari Data Toolsの **「2. フォーム準備」** を開きます。

@@ -2,6 +2,8 @@
 
 [日本語](Google_Forms_Guide_JA.md) · [English](Google_Forms_Guide_EN.md) · Bahasa Indonesia
 
+Kuesioner ini menerapkan prinsip desain perilaku (behavioral design) berdasarkan pengalaman praktik selama lebih dari satu dekade. Petunjuk visual, termasuk emoji, sengaja digunakan untuk membantu responden mengisi kuesioner secara intuitif dan mengurangi kesalahan dalam memberikan jawaban, bukan sekadar sebagai hiasan. Untuk penjelasan lebih lanjut tentang dasar desain ini, lihat [Panduan Penyusunan Kuesioner Yukari 3](https://github.com/tohru-murakami/Yukari_Code_3/blob/main/Manuals/Questionnaire_Guide_ID.md).
+
 ## Menyiapkan survei
 
 1. Buka **2. Persiapan formulir** di Yukari Data Tools.
