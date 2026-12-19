@@ -13,6 +13,8 @@ npm test
 npm run build
 ```
 
+自動テスト・GitHub Actions・リリース前の確認については、[Quality assurance（英語）](QUALITY.md) を参照してください。
+
 ビルド後、作業フォルダー直下の `Yukari_Data_Tools.html` をブラウザで開き、「架空名簿で試す」を押し、127人の名簿が表示されることを確認します。画面は `src/ui/index.html`、CSSは `src/ui/style.css`、動作は `src/ui/app.ts` を編集して再ビルドします。
 
 ## アンケートのプレビュー

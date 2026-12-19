@@ -1,0 +1,13 @@
+# Build/test tooling and local reference checkout
+/Developer/node_modules/
+/Developer/test-output/
+/Developer/test-results/
+/Developer/playwright-report/
+/Developer/release-output/
+/.ci-yukari3/
+
+# Local scratch and private data (never commit real student information)
+/.private-data/
+/private-data/
+*.local
+.DS_Store

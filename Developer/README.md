@@ -15,6 +15,8 @@ npm test
 npm run build
 ```
 
+For automated browser tests, the GitHub Actions configuration, and the release checks, see [Quality assurance](QUALITY.md).
+
 After building, open **`Yukari_Data_Tools.html` at the repository root** in a browser. Select **Student roster → Try the sample roster** and check that 127 students are displayed. Repeat with Japanese, English, and Indonesian as the interface language to check that the appropriate sample roster is loaded.
 
 The build strips TypeScript-only syntax and embeds the JavaScript, CSS, translations, questionnaire template, and sample rosters into the standalone HTML file. The browser does not require Node.js. Edit `src/ui/index.html` for the HTML template, `src/ui/style.css` for styles, and the TypeScript files in `src/ui/` for interface behavior. Data processing and validation are implemented in `src/core/`. Rebuild the HTML after making changes.

@@ -1,0 +1,122 @@
+name: Yukari Data Tools quality
+on:
+  push:
+    branches: ['**']
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      suite:
+        description: Test scope
+        type: choice
+        options: [smoke, release]
+        default: smoke
+permissions:
+  contents: read
+concurrency:
+  group: ydt-${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}-${{ inputs.suite || 'auto' }}
+  cancel-in-progress: true
+defaults:
+  run:
+    working-directory: Developer
+    shell: bash
+jobs:
+  core:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: Developer/package-lock.json
+      - run: npm ci
+      - run: mkdir -p test-output
+      - name: Type check
+        run: set -o pipefail; npm run typecheck 2>&1 | tee test-output/typecheck.log
+      - name: Core tests
+        run: set -o pipefail; npm test 2>&1 | tee test-output/core.log
+      - name: Verify the distributed HTML byte for byte
+        run: npm run build && git diff --exit-code -- ../Yukari_Data_Tools.html
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: core-logs
+          path: Developer/test-output/
+          retention-days: 7
+
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v5
+        with:
+          repository: tohru-murakami/Yukari_Code_3
+          ref: 102cf3f2986088da4e16da44eb9d875cd421b027
+          path: .ci-yukari3
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: Developer/package-lock.json
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e -- --project=chromium
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: smoke-chromium-linux
+          path: Developer/test-output/
+          retention-days: 7
+
+  browser-release:
+    if: startsWith(github.ref, 'refs/tags/v') || inputs.suite == 'release'
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-24.04
+            install: chromium firefox webkit
+            dependencies: --with-deps
+            projects: --project=chromium --project=firefox --project=webkit
+          - os: macos-15
+            install: chromium firefox webkit
+            dependencies: ''
+            projects: --project=chromium --project=firefox --project=webkit --project=tablet
+          - os: windows-2025
+            install: chromium firefox webkit chrome msedge
+            dependencies: ''
+            projects: --project=chromium --project=firefox --project=webkit --project=chrome --project=edge
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v5
+        with:
+          repository: tohru-murakami/Yukari_Code_3
+          ref: 102cf3f2986088da4e16da44eb9d875cd421b027
+          path: .ci-yukari3
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: Developer/package-lock.json
+      - run: npm ci
+      - run: npx playwright install ${{ matrix.dependencies }} ${{ matrix.install }}
+      - run: npm run test:e2e -- ${{ matrix.projects }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-${{ matrix.os }}
+          path: Developer/test-output/
+          retention-days: 7
