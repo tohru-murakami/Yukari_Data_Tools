@@ -71,10 +71,17 @@ function addShortDisplays(columns: string[], rows: string[][]) {
   return rows.map((row, index) => [...row, frequencies.get(labels[index]) === 1 ? labels[index] : `${labels[index]} (${row[id].trim()})`]);
 }
 
+// Yukari 3 calls the calculation identifier ID; YDT stores it as code.
+// Keep studentID (the institutional student number) separate.
+function normalizeStudentCodeColumn(value: string): string {
+  const trimmed = value.trim();
+  return /^(?:id|code)$/i.test(trimmed) ? "code" : trimmed;
+}
+
 function readRoster(source: string) {
   const [header, ...rows] = readCsv(source);
   const aliases = new Map([["studentId", "studentID"], ["respondentUsername", "userName"], ["classId", "class"], ["Class", "class"], ["team", "group"], ["Team", "group"], ["Group", "group"]]);
-  const columns = header?.map(value => aliases.get(value.trim()) ?? value.trim()) ?? [];
+  const columns = header?.map(normalizeStudentCodeColumn).map(value => aliases.get(value) ?? value) ?? [];
   if (!columns.length) throw new Error(uiText("名簿が空です。"));
   if (columns.some(column => !column) || new Set(columns).size !== columns.length) {
     throw new Error(uiText("CSVの1行目に空欄または重複した列名があります。"));

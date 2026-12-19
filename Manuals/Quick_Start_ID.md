@@ -27,6 +27,8 @@ studentID,name,userName
 002,Rafi Putra,student002@example.edu
 ```
 
+YDT menetapkan kode untuk perhitungan pada kolom `code`. Saat mengimpor daftar berkode atau tabel pemetaan kode, `ID` dan `Code` (tanpa membedakan huruf besar dan kecil) juga diterima sebagai nama lain untuk `code`. Sertakan hanya satu kolom tersebut. Kode ini sesuai dengan `ID` di Yukari 3, bukan nomor induk mahasiswa `studentID`.
+
 ### Formulir web dengan autentikasi
 
 Gunakan layanan yang dapat membatasi akses ke akun yang berhak, mencatat identitas akun responden dalam CSV, serta menonaktifkan salinan jawaban, pengeditan jawaban, dan ringkasan hasil. Untuk survei per kelompok, layanan harus dapat mengarahkan responden ke bagian sesuai kelompok yang mereka pilih. Lihat [panduan Google Forms](Google_Forms_Guide_ID.md) jika Anda menggunakan layanan tersebut.
@@ -37,7 +39,7 @@ Gunakan layanan yang dapat membatasi akses ke akun yang berhak, mencatat identit
 2. Pada **Bahasa antarmuka**, pilih **Bahasa Indonesia**.
 3. Buat folder untuk menyimpan berkas latihan.
 
-Mulailah dengan daftar awal pada Tab 1 dan gunakan daftar berkode yang baru disimpan pada tab berikutnya. Untuk latihan, gunakan CSV jawaban dan hasil Yukari 3 yang sudah disediakan. Daftar dan jawaban dengan akhiran _ID memakai nama fiktif Indonesia. Contoh jawaban tetap memakai label formulir asli dalam bahasa Jepang. Mengubah **Bahasa formulir** memengaruhi pratinjau dan ekspor, sementara CSV contoh tetap dapat dimuat.
+Mulailah dengan daftar awal pada Tab 1 dan gunakan daftar berkode yang baru disimpan pada tab berikutnya. Untuk latihan, gunakan CSV jawaban dan hasil Yukari 3 yang sudah disediakan. Daftar dan jawaban dengan akhiran _ID memakai nama fiktif Indonesia. Contoh jawaban menggunakan label formulir dalam bahasa Indonesia. Mengubah **Bahasa formulir** memengaruhi pratinjau dan ekspor, sementara CSV contoh tetap dapat dimuat.
 
 Gunakan daftar mahasiswa dan CSV jawaban dengan akhiran bahasa yang sama (`_ID` di sini). Ketiga bahasa menggunakan CSV hasil Yukari 3 yang sama karena hasilnya mengidentifikasi mahasiswa dengan kode.
 

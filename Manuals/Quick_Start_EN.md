@@ -27,6 +27,8 @@ studentID,name,userName
 002,Rafi Putra,student002@example.edu
 ```
 
+YDT assigns a calculation identifier in the `code` column. When importing a coded roster or code mapping file, `ID` and `Code` (case-insensitive) are also accepted as aliases of `code`. Include only one such column. This identifier corresponds to `ID` in Yukari 3, not the institutional `studentID`.
+
 ### An authenticated web form
 
 Use a service that can restrict access to eligible accounts, record the authenticated respondent identifier in the CSV, and disable response copies, response editing, and results summaries. For group-based surveys, the service must support routing by the selected group. If you use Google Forms, see the [Google Forms guide](Google_Forms_Guide_EN.md).
@@ -37,7 +39,7 @@ Use a service that can restrict access to eligible accounts, record the authenti
 2. Under **Interface language**, select **English**.
 3. Create a folder for your practice outputs.
 
-Use the original roster in Tab 1 and the newly downloaded coded roster in later tabs. For practice, use the provided response and Yukari 3 result CSVs. The _EN rosters and response files use fictional Anglophone names. The response samples retain their original Japanese form labels. Selecting another **Form language** changes the preview and exports, and the existing sample CSVs can still be imported.
+Use the original roster in Tab 1 and the newly downloaded coded roster in later tabs. For practice, use the provided response and Yukari 3 result CSVs. The _EN rosters and response files use fictional Anglophone names. The response samples use English form labels. Selecting another **Form language** changes the preview and exports, and the existing sample CSVs can still be imported.
 
 Use the roster and response CSV with the same language suffix (`_EN` here). All three languages share the same Yukari 3 result CSV, which identifies students by code.
 

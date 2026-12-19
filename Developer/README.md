@@ -11,6 +11,7 @@ Use **Node.js 24**. From the `Developer/` directory, run:
 ```sh
 npm ci
 npm run typecheck
+npm test
 npm run build
 ```
 
@@ -53,7 +54,7 @@ Missing or duplicated student codes prevent export. If codes have been reassigne
 
 In **Student roster**, download and fill in the source roster template. The required columns are `studentID`, `name`, and `userName`. Set `userName` to the identifier recorded by the form when the responder authenticates. The optional columns are `class`, `group`, `plus`, and `minus`. Omit unused columns or leave them blank.
 
-Assign student codes by student ID or at random, then save the coded roster with the additional `code` and `shortDisplay` columns. These values are retained when a coded roster is reopened. The short display name normally combines a shortened student ID and a surname. Japanese names with identical surnames use full names; alphabetic names such as John Smith are displayed in the form SmithJ.
+Assign student codes by student ID or at random, then save the coded roster with the additional `code` and `shortDisplay` columns. These values are retained when a coded roster is reopened. In incoming coded rosters and code mapping files, `ID` and `Code` (case-insensitive) are accepted as aliases of `code`. Use only one of these columns; duplicates are rejected. This is the calculation identifier that Yukari 3 calls `ID`, not the institutional `studentID`. YDT still exports coded rosters with `code` and Yukari 3 questionnaire CSVs with `ID`. The short display name normally combines a shortened student ID and a surname. Japanese names with identical surnames use full names; alphabetic names such as John Smith are displayed in the form SmithJ.
 
 For `plus` and `minus`, the student codes corresponding to a value of 1 in each column can be exported to individual Markdown files. If two or more students are flagged, the file also includes a regular expression for use in Yukari 3.
 

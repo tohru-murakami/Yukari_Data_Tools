@@ -45,7 +45,7 @@ function readTeamResults(source: string): Map<string, TeamRow[]> {
 function readRestorationRoster(source: string) {
   const [header, ...rows] = nonemptyCsv(source);
   if (!header || !rows.length) throw new Error(uiText("確定名簿に学生がいません。"));
-  const [codeColumn, idColumn, nameColumn] = teamColumns(header, ["code", "studentid", "name"]);
+  const [codeColumn, idColumn, nameColumn] = teamColumns(header.map(normalizeStudentCodeColumn), ["code", "studentid", "name"]);
   const keys = header.map(value => value.trim().toLowerCase());
   const groupColumn = keys.includes("group") ? keys.indexOf("group") : keys.indexOf("team");
   const classId = rosterClass(header.map(value =>
