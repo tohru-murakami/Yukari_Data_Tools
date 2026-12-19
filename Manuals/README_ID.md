@@ -29,7 +29,7 @@ Bahasa antarmuka dan bahasa formulir dapat dipilih secara terpisah.
 [Panduan Google Forms](Google_Forms_Guide_ID.md) — Petunjuk pembuatan formulir menggunakan Apps Script atau secara manual.
 
 - [Data contoh](<../Sample Data/>) — Satu kelas berisi 127 mahasiswa dan kelas berisi 100 mahasiswa yang terbagi dalam kelompok yang sudah ada.
-- [Dokumentasi pengembangan dan kode sumber (bahasa Jepang)](../Developer/)
+- [Dokumentasi pengembangan dan kode sumber (bahasa Inggris)](../Developer/) · [Terjemahan bahasa Jepang](../Developer/README_JA.md)
 
 ## Lingkungan penggunaan dan privasi
 

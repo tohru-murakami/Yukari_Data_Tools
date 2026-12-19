@@ -29,7 +29,7 @@ Yukari Data Toolsは、学生の班分けに使うアンケートの準備と、
 [Googleフォーム作成ガイド](Manuals/Google_Forms_Guide_JA.md)　Apps Scriptと手作業の両方の手順
 
 - [サンプルデータ](<Sample Data/>)　単一クラス127人と、既存グループ別に班編成する100人の例
-- [開発者向け資料とソースコード](Developer/)
+- [開発者向け資料とソースコード（英語・主文書）](Developer/) · [日本語版](Developer/README_JA.md)
 
 ## 動作環境とデータの管理
 

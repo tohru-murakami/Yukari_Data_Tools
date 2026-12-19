@@ -29,7 +29,7 @@ You can choose the interface language and the survey language independently.
 [Google Forms Guide](Google_Forms_Guide_EN.md) — Instructions for Apps Script and manual form creation.
 
 - [Sample data](<../Sample Data/>) — A single class of 127 students and a class of 100 students divided into existing groups.
-- [Developer documentation and source code (Japanese)](../Developer/)
+- [Developer documentation and source code](../Developer/) · [Japanese translation](../Developer/README_JA.md)
 
 ## Privacy and system requirements
 

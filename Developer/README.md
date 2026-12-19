@@ -1,6 +1,12 @@
-# Yukari Data Tools 開発環境
+# Yukari Data Tools development
 
-Node.js 24を使い、このフォルダーで以下を実行します。
+[English](README.md) · [日本語 (Japanese)](README_JA.md)
+
+English is the primary language for developer documentation. The Japanese translation is retained during the transition. Beginning with the next release, developer documentation will be maintained in English only. This policy does not change the three-language support for the application, user guides, or questionnaires.
+
+## Prerequisites and local development
+
+Use **Node.js 24**. From the `Developer/` directory, run:
 
 ```sh
 npm ci
@@ -8,60 +14,65 @@ npm run typecheck
 npm run build
 ```
 
-ビルド後、作業フォルダー直下の `Yukari_Data_Tools.html` をブラウザで開き、「架空名簿で試す」を押し、127人の名簿が表示されることを確認します。画面は `src/ui/index.html`、CSSは `src/ui/style.css`、動作は `src/ui/app.ts` を編集して再ビルドします。
+After building, open **`Yukari_Data_Tools.html` at the repository root** in a browser. Select **Student roster → Try the sample roster** and check that 127 students are displayed. Repeat with Japanese, English, and Indonesian as the interface language to check that the appropriate sample roster is loaded.
 
-## アンケートのプレビュー
+The build strips TypeScript-only syntax and embeds the JavaScript, CSS, translations, questionnaire template, and sample rosters into the standalone HTML file. The browser does not require Node.js. Edit `src/ui/index.html` for the HTML template, `src/ui/style.css` for styles, and the TypeScript files in `src/ui/` for interface behavior. Data processing and validation are implemented in `src/core/`. Rebuild the HTML after making changes.
 
-「フォーム準備」に確定名簿CSVをドラッグ＆ドロップするか、ファイルを選択します。「学生名簿」で読み込んだ名簿も利用できます。グループのない127人の名簿では、25人ずつ区切る初期設定で評価ページが6ページになります。設定JSONにはフォーム設定だけが含まれます。
+## Questionnaire preview
 
-## フォーム作成用の書き出し
+In **Form setup**, drop the coded roster CSV into the coded roster area or choose the file. You can also use the roster loaded in **Student roster**.
 
-「フォーム準備」で、手作業用の原稿（TXT）またはGoogleフォーム用スクリプト（GS）を保存します。原稿のファイル名は `Yukari_Form_Draft` で始まります。クラスIDがある場合は両方のファイル名に付きます。
+For a roster of 127 students without groups, the default setting of 25 students per rating page produces six rating pages. The settings JSON contains only form settings.
 
-1. 手作業の場合は、原稿のページごとにセクションを作り、説明文、設問、グリッドの行・列、最後の分岐を設定します。
-2. Googleフォームをスクリプトで作る場合は、Google Apps Scriptの新規プロジェクトにGSの内容を貼り付け、`createYukariForm` を実行します。実行ごとに未公開のフォームが1件作成されます。実行ログの編集URLを開いてください。
-3. 公開前に、対象の学内アカウントへの限定、確認済みメールの収集、回答編集・回答コピー・概要表示・回答の自動保存の無効化を確認します。テスト用の回答者で送信後の表示と末尾の分岐を確認します。締切時には受付を停止します。
+## Exporting materials for form creation
 
-原稿とスクリプトには名簿の短縮表示が含まれます。実名簿から生成したファイルはアンケート担当者が管理します。
+In **Form setup**, save either a text draft for manual form creation (TXT) or a Google Forms script (GS). The draft filename begins with `Yukari_Form_Draft`. If a class ID is specified, it is included in both filenames.
 
-## Googleフォームの回答を変換する
+1. For manual form creation, create a section for each page of the draft. Enter the introductory text, questions, grid rows and columns, and the final branching logic.
+2. To create a Google Form with a script, paste the GS file into a new Google Apps Script project and run `createYukariForm`. Each execution creates one unpublished form. Open the edit URL in the execution log.
+3. Before publishing, restrict responder access to the intended institutional accounts, enable verified email collection, and confirm that response editing, response copies, result summaries, and response autosave are disabled. Use a test responder account to verify the post-submission screen and the final branching logic. Close responses at the deadline.
 
-1. 「学生名簿」で、フォーム作成時と同じ割付の確定名簿CSVを開きます。
-2. 「回答の変換」でGoogleフォームのUTF-8回答CSVを読み込みます。回答日時・ユーザー名・モチベーション・時間の列を確認します。評価列は末尾の角括弧内にある短縮表示で名簿と照合します。
-3. 必要ならタイムゾーン（日本時間またはインドネシア西部時間）と締切を指定します。締切を含めてそれ以前の最新回答を採用し、照合できない回答は除外件数と行番号を表示します。CSVの日時にタイムゾーンが付いていない場合は、画面で選択したタイムゾーンとして読みます。日／月／年のCSVは日付形式を切り替えます。
-4. Yukari 3用CSVを保存し、Yukari 3のアンケート入力欄で開きます。このCSVには学生コードと評価が入ります。未回答者も含め、モチベーション・時間の空欄は3、組合せの空欄はフォーム設定の値（初期値3）を使用します。自分自身への評価欄は空欄です。
+The draft and script contain the short display names from the roster. Files generated from real rosters must be kept under the control of the questionnaire administrator.
 
-## 班編成結果を学籍番号・氏名に戻す
+## Converting Google Forms responses
 
-「結果の復元」で、Yukari 3の班編成結果CSVと、その班編成に使った確定名簿CSV（以前のコード対照表CSVも使用可）を開きます。候補が複数ある場合は、採用する候補を選びます。照合が通ると「班名簿CSVを保存」で、班・学籍番号・氏名を1人1行で保存できます。
+1. In **Student roster**, open the same coded roster CSV that was used to prepare the form, with the original student code assignments.
+2. In **Convert responses**, load the UTF-8 response CSV from Google Forms. Check the timestamp, user name, motivation, and available-time columns. Rating columns are matched to the roster using the short display name in the trailing square brackets of each column heading.
+3. Specify the time zone (Japan Standard Time or Western Indonesia Time) and deadline if necessary. The latest response at or before the deadline is retained. The number and line numbers of unmatched responses are displayed. Timestamps without a time zone are interpreted using the selected time zone. For a CSV using day/month/year dates, change the date format setting.
+4. Save the Yukari 3 CSV and open it in the questionnaire input in Yukari 3. The file contains student codes and ratings. Missing motivation and time values, including those of nonrespondents, are set to 3. Missing peer ratings use the value specified in the form settings (default: 3). Self-rating cells are left blank.
 
-グループ別に編成したときは、クラス全員の確定名簿と、1グループ分の結果を開きます。結果に含まれるコードからグループを判定し、該当グループ全員を照合します。出力には `group` と `team` を入れ、クラス識別子があれば `class` にも記録します。
+## Restoring student IDs and names to team assignments
 
-学生コードの不足や重複がある場合は出力を止めます。割付を振り直した場合は、対応する確定名簿を選んでください。学生コードの集合が同じ別の割付は、CSVだけでは判別できません。
+In **Restore results**, open the team assignment CSV exported by Yukari 3 and the coded roster CSV used for that assignment. A legacy code mapping CSV is also accepted. If the results contain multiple candidates, select the one to adopt. When validation succeeds, choose **Save team roster CSV** to export one row per student with the team, student ID, and name.
 
-## 元名簿と確定名簿
+When teams are formed within existing groups, open the coded roster for the entire class and the assignment result for one group. The group is identified from the student codes in the result, and all students in that group are checked. The output includes `group` and `team`, and, if a class identifier is available, `class`.
 
-「学生名簿」で元名簿テンプレートを保存して入力します。必須列は `studentID`、`name`、`userName` です。フォームで認証時に記録される識別子を `userName` に指定します。`class`、`group`、`plus`、`minus` は任意です。使わない列は省略するか空欄にします。
+Missing or duplicated student codes prevent export. If codes have been reassigned, use the corresponding coded roster. A different assignment of the same set of student codes cannot be identified from the result CSV alone.
 
-学籍番号順またはランダムでコードを割り付け、`code` と `shortDisplay` を追加した確定名簿を保存します。確定名簿を再度開くと両列の値を引き継ぎます。短縮表示は短い学籍番号と姓が基本です。和文の同姓はフルネーム、アルファベット表記では John Smith を SmithJ のように表示します。
+## Source rosters and coded rosters
 
-`plus` と `minus` は、各列で1の学生コードを個別のMarkdownに書き出します。2人以上の場合はYukari 3向け正規表現も含まれます。
+In **Student roster**, download and fill in the source roster template. The required columns are `studentID`, `name`, and `userName`. Set `userName` to the identifier recorded by the form when the responder authenticates. The optional columns are `class`, `group`, `plus`, and `minus`. Omit unused columns or leave them blank.
 
-`class` はクラス識別子です。値があれば出力に表示します。`group` に値がある場合は、各グループ10人としてコードを割り付けます。IとOはグループ記号に使いません。グループが空欄の学生は未指定として扱います。「フォーム準備」のプレビューでは、所属グループを選ぶと、そのグループの評価ページを表示します。送信前に評価の向きを確認し、修正するときはグループ選択に戻ります。プレビューと同じ分岐を手作業用の原稿とGoogleフォーム用スクリプトに書き出せます。グループ内回答型では、所属グループを照合し、グループ別のYukari 3用CSVを保存できます。
+Assign student codes by student ID or at random, then save the coded roster with the additional `code` and `shortDisplay` columns. These values are retained when a coded roster is reopened. The short display name normally combines a shortened student ID and a surname. Japanese names with identical surnames use full names; alphabetic names such as John Smith are displayed in the form SmithJ.
 
-旧形式の名簿の `team` 列は `group` として読み込み、確定名簿には `group` を出力します。Yukari 3が最適化して作る班は Team です。
+For `plus` and `minus`, the student codes corresponding to a value of 1 in each column can be exported to individual Markdown files. If two or more students are flagged, the file also includes a regular expression for use in Yukari 3.
 
-## サンプルデータの場所
+`class` identifies the class. If present, it is included in the output. For rosters with assigned groups, each specified `group` must contain ten students. The letters I and O are not used as group identifiers. Students whose group is blank are treated as unassigned.
 
-`Sample Data/Single Class/` はクラス全体の班編成、`Sample Data/Groups to Teams/` は既定のグループごとにチームを編成する例です。ファイル名の先頭は、1が学生名簿、2がフォーム準備、3が回答の変換、4が結果の復元に対応します。内蔵サンプルは `Single Class/1-source_single_class_127_JA.csv` からビルド時に取り込みます。
+In the **Form setup** preview, selecting a group opens that group's rating pages. Responders confirm the rating direction before submission; if a correction is needed, they return to group selection. Both the manual draft and the Google Forms script preserve this branching structure. Responses to a group-specific questionnaire are checked against roster membership, and Yukari 3 CSV files can be saved separately for each group.
 
-グループ付きフォームを公開する前に、所属グループを選ぶと該当する評価ページに移動し、他グループのページを経由せず確認画面に進むことをテストしてください。「やり直す」は所属グループの選択へ戻り、「大丈夫」は送信へ進みます。Googleフォームで最初に戻る操作では、それまでに入力した回答は保持されます。
+For older rosters, the `team` column is read as `group`, and coded rosters are exported with `group`. In this project, a Group is an existing group of students; a Team is a unit formed by optimization in Yukari 3.
 
+## Sample data and verification
 
-単一クラス127人とグループ別C01の実行手順は、[操作ガイド](../Manuals/Quick_Start_JA.md)に従ってください。配布例の名簿・回答・最適化結果はすべて架空データです。
+`Sample Data/Single Class/` contains an example of team assignment across an entire class. `Sample Data/Groups to Teams/` contains an example of forming teams within existing groups. The leading filename digits correspond to the four tabs: 1 for Student roster, 2 for Form setup, 3 for Convert responses, and 4 for Restore results. At build time, the embedded rosters are loaded from `Sample Data/Single Class/1-source_single_class_127_JA.csv`, `_EN.csv`, and `_ID.csv` (the same filename stem with language-specific suffixes).
 
-## 多言語対応
+Before publishing a group-specific form, test that selecting a group leads to its own rating pages and then to the confirmation page without passing through other groups' pages. Confirm that the correction option returns to group selection and the acceptance option proceeds to submission. When the responder returns to the beginning in Google Forms, previously entered responses are retained.
 
-操作画面とフォームの言語は別々に選べます。画面文言は `src/templates/interface-translations.json`、フォーム文言は `src/templates/form-translations.json` で管理します。設問ID・既存の日本語回答との照合・評価値の対応は共通です。
+Follow the [English Quick Start guide](../Manuals/Quick_Start_EN.md) for the 127-student single-class example and the grouped C01 example. [日本語](../Manuals/Quick_Start_JA.md) and [Bahasa Indonesia](../Manuals/Quick_Start_ID.md) are also available. The distributed rosters, responses, and optimization results are all synthetic. Use synthetic data for repository fixtures and verification; keep real student rosters, responses, code mappings, and results outside the repository.
 
-復元CSVは `team,studentID,name` を使い、クラス・グループがあれば `class`・`group` を前に追加します。表示言語を変えてもCSVの列名は変わりません。
+## Multilingual support
+
+The interface and questionnaire languages can be selected independently. Interface text is managed in `src/templates/interface-translations.json`; questionnaire text is managed in `src/templates/form-translations.json`. Question identifiers, matching of existing Japanese responses, and numeric rating mappings are shared.
+
+The restored roster CSV uses `team,studentID,name`, with `class` and `group` prepended when applicable. CSV field names do not change with the display language.
