@@ -43,6 +43,8 @@ Jaga kerahasiaan daftar asli, tabel pemetaan kode, dan berkas CSV jawaban. Batas
 
 Metode Yukari telah diteliti dalam pembentukan tim praktikum diseksi anatomi. Yukari Data Tools mendukung pengolahan kuesioner dan penyusunan daftar tim untuk Yukari 3. Kutip artikel berikut untuk menjelaskan metode tersebut. Catat versi atau commit Yukari Data Tools dan Yukari 3 beserta pengaturan yang digunakan.
 
+Arsip perangkat lunak (versi 3.1.0+261230.0): [DOI: 10.5281/zenodo.25783334](https://doi.org/10.5281/zenodo.25783334).
+
 Murakami T, Araki T, Tajika Y, Ueno H, Ichinose S, Iwasaki H, Yorifuji H. [Optimizing anatomy dissection teams using the Yukari method: A peer compatibility-based approach](https://doi.org/10.1002/ase.70124). *Anatomical Sciences Education*. 2025;18(11):1262–1277.
 
 Yukari Data Tools didistribusikan dengan [Lisensi MIT](../LICENSE).

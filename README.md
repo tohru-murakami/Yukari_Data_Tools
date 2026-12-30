@@ -43,6 +43,8 @@ Yukari Data Toolsは、学生の班分けに使うアンケートの準備と、
 
 Yukari methodは、解剖実習の班編成を対象に研究された方法です。Yukari Data Toolsは、Yukari 3を利用したアンケート処理と班名簿作成を支援するためのアプリです。方法を引用する際は次の原著を、使用したソフトウェアを記録する際はYukari Data ToolsとYukari 3の版またはコミット、使用した設定を明記してください。
 
+ソフトウェアのアーカイブ（バージョン 3.1.0+261230.0）：[DOI: 10.5281/zenodo.25783334](https://doi.org/10.5281/zenodo.25783334)。
+
 Murakami T, Araki T, Tajika Y, Ueno H, Ichinose S, Iwasaki H, Yorifuji H. [Optimizing anatomy dissection teams using the Yukari method: A peer compatibility-based approach](https://doi.org/10.1002/ase.70124). *Anatomical Sciences Education*. 2025;18(11):1262–1277.
 
 Yukari Data ToolsはMITライセンスで配布します。[ライセンス全文](LICENSE)をご覧ください。

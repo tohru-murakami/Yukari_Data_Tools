@@ -43,6 +43,8 @@ Keep original rosters, code mappings, and response CSV files private. Restrict a
 
 The Yukari method was studied in anatomy dissection teams. Yukari Data Tools supports questionnaire processing and roster preparation for Yukari 3. Cite the paper for the method and record the versions or commits of both Yukari Data Tools and Yukari 3, together with the settings used.
 
+Archived software (version 3.1.0+261230.0): [DOI: 10.5281/zenodo.25783334](https://doi.org/10.5281/zenodo.25783334).
+
 Murakami T, Araki T, Tajika Y, Ueno H, Ichinose S, Iwasaki H, Yorifuji H. [Optimizing anatomy dissection teams using the Yukari method: A peer compatibility-based approach](https://doi.org/10.1002/ase.70124). *Anatomical Sciences Education*. 2025;18(11):1262–1277.
 
 Yukari Data Tools is distributed under the [MIT License](../LICENSE).
