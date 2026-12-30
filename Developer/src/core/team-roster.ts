@@ -1,6 +1,7 @@
 interface TeamRow {
   team: string;
   members: string[];
+  assignmentId?: string;
 }
 
 function nonemptyCsv(source: string): string[][] {
@@ -22,6 +23,7 @@ function readTeamResults(source: string): Map<string, TeamRow[]> {
   if (!header || !rows.length) throw new Error(uiText("班編成結果に班がありません。"));
   const [teamColumn, sizeColumn, membersColumn] = teamColumns(header, ["team", "team size", "members"]);
   const candidateColumn = header.findIndex(cell => cell.trim().toLowerCase() === "candidate");
+  const assignmentId = readAssignmentId(header, rows);
   const candidates = new Map<string, TeamRow[]>();
   rows.forEach((row, index) => {
     const line = index + 2;
@@ -36,7 +38,7 @@ function readTeamResults(source: string): Map<string, TeamRow[]> {
       throw new Error(uiText("班編成結果の{{0}}行目で、班の人数と学生コードが一致しません。", line));
     }
     const teams = candidates.get(candidate) ?? [];
-    teams.push({ team, members });
+    teams.push({ team, members, assignmentId });
     candidates.set(candidate, teams);
   });
   return candidates;
@@ -63,10 +65,19 @@ function readRestorationRoster(source: string) {
   });
   const counts = new Map<string, number>();
   for (const { group } of byCode.values()) counts.set(group, (counts.get(group) ?? 0) + 1);
-  return { byCode, counts, classId, grouped: [...counts.keys()].some(Boolean) };
+  const assignmentId = readAssignmentId(header, rows);
+  return { byCode, counts, classId, assignmentId, grouped: [...counts.keys()].some(Boolean) };
 }
 
 function restoreTeamRoster(teams: TeamRow[], roster: ReturnType<typeof readRestorationRoster>) {
+  const assignmentId = teams[0]?.assignmentId;
+  if (teams.some(team => team.assignmentId !== assignmentId)) {
+    throw new Error(uiText("割付ID（AssignmentID）が空欄、重複、不統一、または不正な形式です。"));
+  }
+  if (assignmentId && roster.assignmentId && assignmentId !== roster.assignmentId) {
+    throw new Error(uiText("割付IDが一致しません。この班編成結果に対応する確定名簿を選んでください。復元を中止しました。"));
+  }
+  const verified = Boolean(assignmentId && roster.assignmentId);
   const used = new Set<string>();
   const teamNumbers = new Set<string>();
   const groups = new Set<string>();
@@ -97,5 +108,5 @@ function restoreTeamRoster(teams: TeamRow[], roster: ReturnType<typeof readResto
   if (roster.classId) header.unshift("class");
   const prefix = [roster.classId, group].filter(Boolean);
   return { csv: writeCsv([header, ...rows.map(row => [...prefix, ...row])]), studentCount: rows.length,
-    teamCount: teamNumbers.size, group };
+    teamCount: teamNumbers.size, group, verified };
 }

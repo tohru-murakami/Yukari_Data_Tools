@@ -24,13 +24,16 @@ interface RosterAssignment {
   restored: boolean;
   codeMethod: "sequential" | "random" | "existing";
   classId: string;
+  assignmentId?: string;
   groupRoster?: GroupRoster;
 }
 
 let assignment: RosterAssignment | undefined;
 
 function confirmedRosterRows(current: RosterAssignment): string[][] {
-  return [["code", ...current.columns], ...current.rows.map((row, index) => [current.codes[index], ...row])];
+  const metadata = current.assignmentId ? ["AssignmentID"] : [];
+  return [["code", ...current.columns, ...metadata], ...current.rows.map((row, index) =>
+    [current.codes[index], ...row, ...(current.assignmentId ? [current.assignmentId] : [])])];
 }
 
 function renderRoster(current: RosterAssignment) {
@@ -75,10 +78,14 @@ function createRosterAssignment(csv: string, fileName: string, requireSavedCodes
   const groupRoster = readGroupRoster(roster);
   const restored = savedCodes(roster, groupRoster);
   const codeColumn = roster.columns.indexOf("code");
+  const assignmentId = readAssignmentId(roster.columns, roster.rows);
+  if (assignmentId && !restored) throw new Error(uiText("割付ID付き名簿には学生コードが必要です。"));
+  const metadataColumn = roster.columns.findIndex(column => column.toLowerCase() === "assignmentid");
   if (requireSavedCodes && !restored) throw new Error(uiText("code と shortDisplay が入った確定名簿CSVを選んでください。"));
   return {
-    columns: roster.columns.filter((_, index) => index !== codeColumn),
-    rows: roster.rows.map(row => row.filter((_, index) => index !== codeColumn)),
+    columns: roster.columns.filter((_, index) => index !== codeColumn && index !== metadataColumn),
+    rows: roster.rows.map(row => row.filter((_, index) => index !== codeColumn && index !== metadataColumn)),
+    assignmentId: restored ? assignmentId : newAssignmentId(),
     ids, names, date, fileName, revision: 0,
     classId: roster.classId, groupRoster, codes: restored ?? sequentialCodes(ids, groupRoster),
     codeMethod: restored ? "existing" : "sequential",
@@ -126,6 +133,7 @@ rerollButton.addEventListener("click", () => {
     current.revision++;
     current.codes = assignRosterCodes(current.ids, current.date, current.revision, current.groupRoster);
   } while (current.codes.every((code, index) => code === previous[index]));
+  current.assignmentId = newAssignmentId();
   renderRoster(current);
   renderAdjustmentOutput(current);
 });
@@ -145,6 +153,7 @@ codeMethod.addEventListener("change", () => {
   current.codes = current.codeMethod === "random"
     ? assignRosterCodes(current.ids, current.date, 0, current.groupRoster)
     : sequentialCodes(current.ids, current.groupRoster);
+  current.assignmentId = newAssignmentId();
   renderRoster(current);
   renderAdjustmentOutput(current);
 });

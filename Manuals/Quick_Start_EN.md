@@ -136,3 +136,7 @@ Use the files in `Sample Data/Groups to Teams/`. This exercise restores the team
 6. Load your results CSV and the coded roster in Tab 4. Save the restored team roster.
 
 The practice files use **By student ID** so your codes match the provided results. You can use **Random** for your own data. CSV field names and filenames are independent of the interface language.
+
+## Preventing roster mix-ups with AssignmentID
+
+When Yukari Data Tools (YDT) assigns anonymous codes, it generates a random assignment identifier (`AssignmentID`) that is not derived from names or student numbers. The identifier is carried from the finalized roster to the Yukari 3 input CSV, compatibility matrix, and assignment results CSV. For name restoration, use the same finalized roster saved at the time of code assignment. If the identifiers differ, YDT blocks preview and export. If either file uses an older format without the identifier, YDT warns that the match has not been verified. AssignmentID detects accidental mismatches; it is not a digital signature. Use compatible versions of both applications and do not edit the identifier manually.

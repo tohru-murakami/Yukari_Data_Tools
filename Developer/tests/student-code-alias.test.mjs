@@ -13,7 +13,7 @@ function appFunction(name, next) {
   assert(start >= 0 && end > start);
   return stripTypeScriptTypes(app.slice(start, end));
 }
-const ctx = vm.createContext({});
+const ctx = vm.createContext({crypto: globalThis.crypto});
 vm.runInContext([
   "const QUESTIONNAIRE = " + read("../src/templates/Yukari_Questionnaire_Generic_JA_Pair_Adjustments.json"),
   "const FORM_TRANSLATIONS = " + read("../src/templates/form-translations.json"),
@@ -106,3 +106,26 @@ for (const folder of ["Single Class", "Groups to Teams"]) {
     });
   }
 }
+
+test("assignment IDs identify mappings, reject wrong rosters, and preserve legacy status", () => {
+  const source = (classId) => "class,studentID,name,userName\n" +
+    [1,2].map(i => classId + "," + classId + "-" + i + ",Student " + i + ",s" + i + "@example.invalid").join("\n");
+  const c01 = a.createRosterAssignment(source("C01"), "C01.csv");
+  const c02 = a.createRosterAssignment(source("C02"), "C02.csv");
+  assert.equal(json(c01.codes), json(c02.codes));
+  assert.notEqual(c01.assignmentId, c02.assignmentId);
+  assert.notEqual(c02.assignmentId, a.createRosterAssignment(source("C02"), "C02.csv").assignmentId);
+  const csv = a.writeCsv(a.confirmedRosterRows(c02));
+  assert.equal(a.createRosterAssignment(csv, "coded.csv", true).assignmentId, c02.assignmentId);
+  const map = a.readRestorationRoster(csv);
+  const result = "Team,Team Size,Members,AssignmentID\n1,2,S001; S002," + c02.assignmentId + "\n";
+  assert.equal(a.restoreTeamRoster(a.readTeamResults(result).get("1"), map).verified, true);
+  assert.throws(() => a.restoreTeamRoster(a.readTeamResults(result).get("1"), a.readRestorationRoster(a.writeCsv(a.confirmedRosterRows(c01)))), /割付IDが一致しません/);
+  assert.throws(() => a.restoreTeamRoster(a.readTeamResults(result.replace("S002","Z99")).get("1"), map), /Z99/);
+  assert.equal(a.restoreTeamRoster(a.readTeamResults(assignments).get("1"), map).verified, false);
+  assert.equal(a.restoreTeamRoster(a.readTeamResults(assignments).get("1"), a.readRestorationRoster(base)).verified, false);
+  assert.throws(() => a.readTeamResults(result.replace(c02.assignmentId, "")), /割付ID/);
+  assert.throws(() => a.readTeamResults(result + "2,2,S001; S002," + c01.assignmentId), /割付ID/);
+  assert.throws(() => a.readRestorationRoster(csv.replace(c02.assignmentId, c01.assignmentId)), /割付ID/);
+  assert.throws(() => a.readRestorationRoster(csv.replace(c02.assignmentId, "")), /割付ID/);
+});

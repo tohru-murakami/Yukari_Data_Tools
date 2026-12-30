@@ -137,3 +137,7 @@ th {
 #cutoff-days button { width: 100%; padding: .35rem 0; }
 #cutoff-days button[aria-current="date"] { border-color: #006b58; }
 #cutoff-days button[aria-pressed="true"] { background: #006b58; color: white; }
+
+#restore-status { white-space: pre-line; }
+#restore-status[data-verification="unverified"] { font-weight: 600; color: #805b00; }
+#restore-status[data-verification="rejected"] { font-weight: 600; color: #b42318; }

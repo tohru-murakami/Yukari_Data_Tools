@@ -60,7 +60,7 @@ for (const [lang, firstName] of [['ja', '愛甲 悠人'], ['en', 'Adams Arjun'],
     await chooseFile(page, '#response-file', { name: responseName, text: await fixture('Single Class', responseName) });
     await expect(page.locator('#save-yukari-responses')).toBeEnabled();
     const converted = await download(page, '#save-yukari-responses');
-    expect(lines(converted.text)[0]).toBe('Questionnaire Data');
+    expect(lines(converted.text)[0]).toMatch(/^Questionnaire Data \| AssignmentID=[0-9a-f-]+$/);
     const header = lines(converted.text)[1].split(',');
     expect(header.slice(0, 3)).toEqual(['ID', 'motivation', 'time']);
     const expectedCodes = Array.from({ length: 127 }, (_, i) => 'S' + String(i + 1).padStart(3, '0'));
@@ -171,4 +171,82 @@ test('group preview branches, exports and genuine Y3 round trip', async ({ page,
   await expect(page.locator('#restore-status')).toContainText('Z99');
   await expect(page.locator('#save-team-roster')).toBeDisabled();
   await expect(page.locator('#restore-preview')).toBeHidden();
+});
+
+test('AssignmentID survives C02 round trip, rejects C01 and unknown codes, and warns for legacy', async ({ page, context }) => {
+  await access(referencePath);
+  await page.locator('#interface-language').selectOption('en');
+  const folder = 'Groups to Teams';
+  const source = await fixture(folder, '1-source_groups_to_teams_C01_100_EN.csv');
+  // Entirely synthetic. The C01 roster has different identities but the same anonymous codes.
+  const c02source = source.replace(/\bC01\b/g, 'C02');
+  const c01source = source.replace(/m9900/g, 'm8800');
+  const codedRoster = async (name, text) => {
+    await page.locator('#tab-roster').click();
+    await chooseFile(page, '#roster-file', { name, text });
+    await expect(page.locator('#roster-table tbody tr')).toHaveCount(100);
+    await expect(page.locator('#app-status')).toContainText(name);
+    return await download(page, '#save-roster');
+  };
+  const c01 = await codedRoster('C01.csv', c01source);
+  const c02 = await codedRoster('C02.csv', c02source);
+  const assignmentID = file => {
+    expect(lines(file.text)[0]).toMatch(/,AssignmentID$/);
+    const ids = new Set(lines(file.text).slice(1).map(line => line.split(',').at(-1)));
+    expect(ids.size).toBe(1);
+    return [...ids][0];
+  };
+  const id = assignmentID(c02);
+  expect(id).not.toBe(assignmentID(c01));
+  expect(lines(c01.text).slice(1).map(line => line.split(',')[0])).toEqual(lines(c02.text).slice(1).map(line => line.split(',')[0]));
+  // Reload from the saved coded roster so the test checks persistence, not in-memory state.
+  await page.locator('#tab-form').click();
+  await chooseFile(page, '#form-roster-file', c02);
+  await expect(page.locator('#form-roster-status')).toContainText(c02.name);
+  await page.locator('#tab-responses').click();
+  const name = '3-source_responses_groups_to_teams_C01_100_EN.csv';
+  await chooseFile(page, '#response-file', { name, text: await fixture(folder, name) });
+  await expect(page.locator('#response-group-outputs button')).toHaveCount(10);
+  const converted = await download(page, '#response-group-outputs button >> nth=0');
+  expect(lines(converted.text)[0]).toBe('Questionnaire Data | AssignmentID=' + id);
+  expect(converted.text).not.toContain('sample.edu');
+  const y3 = await context.newPage();
+  await y3.goto(pathToFileURL(referencePath).href);
+  await y3.locator('#language').selectOption('en');
+  await chooseFile(y3, '#questionnaire-file input', converted);
+  await expect(y3.locator('#continue')).toBeEnabled();
+  const matrix = await download(y3, '#download-matrix');
+  expect(lines(matrix.text)[0]).toBe('AssignmentID=' + id);
+  await y3.locator('#continue').click();
+  await y3.locator('#run').click();
+  await expect(y3.locator('#export-result')).toBeEnabled({ timeout: 30_000 });
+  const result = await download(y3, '#export-result');
+  expect(assignmentID(result)).toBe(id);
+  // Also verify the exported matrix re-import route.
+  await y3.locator('#source').selectOption('upload');
+  await chooseFile(y3, '#matrix-file input', matrix);
+  await y3.locator('#run').click();
+  await expect(y3.locator('#export-result')).toBeEnabled({ timeout: 30_000 });
+  expect(assignmentID(await download(y3, '#export-result'))).toBe(id);
+  await y3.close();
+  await restore(page, c02, result);
+  await expect(page.locator('#restore-status')).toContainText('AssignmentID matches');
+  await expect(page.locator('#restore-preview-table tbody tr')).toHaveCount(10);
+  const restored = await download(page, '#save-team-roster');
+  expect(lines(restored.text).slice(1).every(line => line.startsWith('C02,A,'))).toBe(true);
+  await chooseFile(page, '#restore-map-file', c01);
+  await expect(page.locator('#restore-status')).toContainText('AssignmentID mismatch');
+  await expect(page.locator('#restore-preview')).toBeHidden();
+  await expect(page.locator('#restore-preview-table tbody tr')).toHaveCount(0);
+  await expect(page.locator('#save-team-roster')).toBeDisabled();
+  await chooseFile(page, '#restore-map-file', c02);
+  await chooseFile(page, '#restore-result-file', { name:'unknown.csv', text:result.text.replace(/\bA01\b/g,'Z99') });
+  await expect(page.locator('#restore-status')).toContainText('Z99');
+  await expect(page.locator('#restore-preview')).toBeHidden();
+  await expect(page.locator('#save-team-roster')).toBeDisabled();
+  const legacyResult = { name:'legacy.csv', text:lines(result.text).map(line => line.replace(/,[^,]+$/, '')).join('\n') };
+  await chooseFile(page, '#restore-result-file', legacyResult);
+  await expect(page.locator('#restore-status')).toContainText('legacy format, unverified');
+  await expect(page.locator('#save-team-roster')).toBeEnabled();
+  await expect(page.locator('#restore-preview')).toBeVisible();
 });

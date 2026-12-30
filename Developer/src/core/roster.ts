@@ -78,6 +78,28 @@ function normalizeStudentCodeColumn(value: string): string {
   return /^(?:id|code)$/i.test(trimmed) ? "code" : trimmed;
 }
 
+// A random UUID identifies a saved code mapping, not a person or a class.
+function newAssignmentId(): string {
+  const bytes = crypto.getRandomValues(new Uint8Array(16));
+  bytes[6] = (bytes[6] & 15) | 64;
+  bytes[8] = (bytes[8] & 63) | 128;
+  const hex = Array.from(bytes, value => value.toString(16).padStart(2, "0")).join("");
+  return [hex.slice(0, 8), hex.slice(8, 12), hex.slice(12, 16), hex.slice(16, 20), hex.slice(20)].join("-");
+}
+
+// An absent column is legacy; a present column must have one valid ID on every row.
+function readAssignmentId(header: string[], rows: string[][]): string | undefined {
+  const matches = header.flatMap((cell, index) => cell.trim().toLowerCase() === "assignmentid" ? [index] : []);
+  if (!matches.length) return undefined;
+  const values = rows.map(row => row[matches[0]]?.trim().toLowerCase() ?? "");
+  const value = values[0];
+  if (matches.length !== 1 || !value || !/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(value) ||
+      values.some(id => id !== value)) {
+    throw new Error(uiText("割付ID（AssignmentID）が空欄、重複、不統一、または不正な形式です。"));
+  }
+  return value;
+}
+
 function readRoster(source: string) {
   const [header, ...rows] = readCsv(source);
   const aliases = new Map([["studentId", "studentID"], ["respondentUsername", "userName"], ["classId", "class"], ["Class", "class"], ["team", "group"], ["Team", "group"], ["Group", "group"]]);

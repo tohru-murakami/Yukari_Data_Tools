@@ -79,3 +79,11 @@ Follow the [English Quick Start guide](../Manuals/Quick_Start_EN.md) for the 127
 The interface and questionnaire languages can be selected independently. Interface text is managed in `src/templates/interface-translations.json`; questionnaire text is managed in `src/templates/form-translations.json`. Question identifiers, matching of existing Japanese responses, and numeric rating mappings are shared.
 
 The restored roster CSV uses `team,studentID,name`, with `class` and `group` prepended when applicable. CSV field names do not change with the display language.
+
+## Assignment identity (Yukari 3 interoperability)
+
+New code assignments generate a random UUID v4 (AssignmentID) using the browser's cryptographic random generator. It contains no name, student number, class identifier, or other input data. The same ID is written to every row of the saved coded roster and preserved when that roster is reopened. Reassigning the codes generates a new ID. Retain the actual saved coded roster; regenerating it from the original roster generates a new identity, even if its student codes happen to be the same.
+
+Response conversion adds the ID to the existing single-cell questionnaire title: `Questionnaire Data | AssignmentID=<uuid>`. All group files for the same coded roster carry the same ID. Yukari 3 passes this ID through its compatibility matrix and result CSV. In result restoration, if both IDs exist but differ, the preview and export are blocked. A present ID column must be valid and consistent on every row; invalid, blank, or mixed IDs are rejected. A missing ID on either side indicates a legacy, unverified combination; the interface explicitly warns before permitting restoration. The existing code membership, duplicate and completeness checks still apply.
+
+The ID authenticates neither file contents nor users; it detects accidental mixing of independent assignments, not deliberate modifications. Keep the coded roster with personal information separate from the anonymous calculation data. Do not remove the metadata from calculation files. Use corresponding updated versions of both applications; older software may discard metadata.

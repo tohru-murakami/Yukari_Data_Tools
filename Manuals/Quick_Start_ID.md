@@ -136,3 +136,7 @@ Gunakan berkas di `Sample Data/Groups to Teams/`. Dalam latihan ini Anda akan me
 6. Muat CSV hasil dan daftar berkode pada Tab 4, lalu simpan daftar tim yang dipulihkan.
 
 Latihan memakai **Urut nomor induk** agar kode sesuai dengan hasil yang disediakan. Anda dapat memakai **Acak** untuk data sendiri. Nama kolom CSV dan nama berkas tetap sama saat bahasa antarmuka diganti.
+
+## Mencegah tertukarnya daftar mahasiswa dengan AssignmentID
+
+Saat Yukari Data Tools (YDT) menetapkan kode anonim, aplikasi menghasilkan pengenal penetapan acak (`AssignmentID`) yang tidak berasal dari nama atau nomor induk mahasiswa. Pengenal ini diteruskan dari daftar final ke CSV masukan Yukari 3, matriks kompatibilitas, dan CSV hasil pembagian kelompok. Untuk memulihkan nama, gunakan daftar final yang sama dengan yang disimpan saat penetapan kode. Jika pengenal berbeda, YDT memblokir pratinjau dan ekspor. Jika salah satu berkas menggunakan format lama tanpa pengenal, YDT menampilkan peringatan bahwa kecocokan belum diverifikasi. AssignmentID mencegah kesalahan pertukaran yang tidak disengaja; pengenal ini bukan tanda tangan digital. Gunakan versi kedua aplikasi yang kompatibel dan jangan mengubah pengenal secara manual.

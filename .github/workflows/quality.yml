@@ -58,7 +58,7 @@ jobs:
       - uses: actions/checkout@v5
         with:
           repository: tohru-murakami/Yukari_Code_3
-          ref: 102cf3f2986088da4e16da44eb9d875cd421b027
+          ref: 1c9ad7912e2a8ca0a3b0960c1092e251e3f17a17
           path: .ci-yukari3
           persist-credentials: false
       - uses: actions/setup-node@v4
@@ -77,7 +77,8 @@ jobs:
           retention-days: 7
 
   browser-release:
-    if: startsWith(github.ref, 'refs/tags/v') || inputs.suite == 'release'
+    # Run the full browser matrix on this review branch without creating a release tag.
+    if: startsWith(github.ref, 'refs/tags/v') || inputs.suite == 'release' || github.ref == 'refs/heads/review/assignment-id-261230'
     strategy:
       fail-fast: false
       matrix:
@@ -103,7 +104,7 @@ jobs:
       - uses: actions/checkout@v5
         with:
           repository: tohru-murakami/Yukari_Code_3
-          ref: 102cf3f2986088da4e16da44eb9d875cd421b027
+          ref: 1c9ad7912e2a8ca0a3b0960c1092e251e3f17a17
           path: .ci-yukari3
           persist-credentials: false
       - uses: actions/setup-node@v4

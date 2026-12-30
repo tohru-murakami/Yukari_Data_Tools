@@ -10,6 +10,7 @@ let restorationRoster: ReturnType<typeof readRestorationRoster> | undefined;
 
 function checkTeamRoster(download = false) {
   saveTeamRoster.disabled = true;
+  delete teamStatus.dataset.verification;
   if (!download) {
     restorePreview.hidden = true;
     restorePreviewTable.replaceChildren();
@@ -24,10 +25,14 @@ function checkTeamRoster(download = false) {
     return;
   }
   try {
-    const { csv, studentCount, teamCount, group } = restoreTeamRoster(selected, restorationRoster);
+    const { csv, studentCount, teamCount, group, verified } = restoreTeamRoster(selected, restorationRoster);
     const classId = restorationRoster.classId;
     const scope = [classId ? uiText("クラス {{0}}", classId) : "", group ? uiText("グループ {{0}}", group) : ""].filter(Boolean).join("・");
     teamStatus.textContent = uiText("{{0}}{{1}}{{2}}・{{3}}人を照合しました。", scope ? scope + "　" : "", teamCount, group ? uiText("チーム") : uiText("班"), studentCount);
+    teamStatus.dataset.verification = verified ? "verified" : "unverified";
+    teamStatus.textContent += "\n" + (verified
+      ? uiText("割付ID一致：同じ割付であることを確認しました。")
+      : uiText("警告：割付IDなし（旧形式・未照合）。匿名コードは一致しても同じ名簿とは限りません。元の確定名簿を確認してください。"));
     saveTeamRoster.disabled = false;
     if (download) {
       const candidate = teamCandidates.size > 1 ? `candidate_${candidatePicker.value}` : "";
@@ -53,6 +58,9 @@ function checkTeamRoster(download = false) {
       restorePreviewArea.scrollLeft = 0;
     }
   } catch (error) {
+    restorePreview.hidden = true;
+    restorePreviewTable.replaceChildren();
+    teamStatus.dataset.verification = "rejected";
     teamStatus.textContent = (error as Error).message;
   }
 }

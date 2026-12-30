@@ -826,5 +826,25 @@
   "今日": [
     "Today",
     "Hari ini"
+  ],
+  "割付ID（AssignmentID）が空欄、重複、不統一、または不正な形式です。": [
+    "AssignmentID is missing, duplicated, inconsistent, or invalid.",
+    "AssignmentID kosong, terduplikasi, tidak konsisten, atau tidak valid."
+  ],
+  "割付ID付き名簿には学生コードが必要です。": [
+    "A roster with an AssignmentID must contain student codes.",
+    "Daftar dengan AssignmentID harus memuat kode mahasiswa."
+  ],
+  "割付IDが一致しません。この班編成結果に対応する確定名簿を選んでください。復元を中止しました。": [
+    "AssignmentID mismatch. Choose the coded roster for these team results. Restoration stopped.",
+    "AssignmentID tidak cocok. Pilih daftar berkode yang sesuai dengan hasil pembagian tim ini. Pemulihan dihentikan."
+  ],
+  "割付ID一致：同じ割付であることを確認しました。": [
+    "AssignmentID matches: the assignment has been verified.",
+    "AssignmentID cocok: penetapan kode telah diverifikasi."
+  ],
+  "警告：割付IDなし（旧形式・未照合）。匿名コードは一致しても同じ名簿とは限りません。元の確定名簿を確認してください。": [
+    "Warning: AssignmentID missing (legacy format, unverified). Matching student codes do not guarantee the same roster. Check the original coded roster.",
+    "Peringatan: AssignmentID tidak ada (format lama, belum diverifikasi). Kode mahasiswa yang cocok tidak menjamin daftar yang sama. Periksa daftar berkode asli."
   ]
 }

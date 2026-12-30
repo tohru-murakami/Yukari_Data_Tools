@@ -151,7 +151,7 @@ function convertResponses(current: RosterAssignment, records: string[][], column
     });
     return {
       group, accepted, missing: members.length - accepted,
-      csv: writeCsv([["Questionnaire Data"], ["ID", "motivation", "time", ...members.map(index => current.codes[index])], ...data]),
+      csv: writeCsv([[current.assignmentId ? "Questionnaire Data | AssignmentID=" + current.assignmentId : "Questionnaire Data"], ["ID", "motivation", "time", ...members.map(index => current.codes[index])], ...data]),
     };
   });
   const accepted = latest.size - groupMismatches.length;
