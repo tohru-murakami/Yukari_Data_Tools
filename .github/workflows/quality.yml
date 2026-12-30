@@ -86,7 +86,8 @@ jobs:
             install: chromium firefox webkit
             dependencies: --with-deps
             projects: --project=chromium --project=firefox --project=webkit
-          - os: macos-15
+          # Standard Intel runner: avoid arm64 hosted-runner capacity cancellations.
+          - os: macos-15-intel
             install: chromium firefox webkit
             dependencies: ''
             projects: --project=chromium --project=firefox --project=webkit --project=tablet

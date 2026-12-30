@@ -25,10 +25,10 @@ The release suite runs the same browser tests on:
 | Runner | Browser projects |
 | --- | --- |
 | Ubuntu 24.04 | Chromium, Firefox, WebKit |
-| macOS 15 | Chromium, Firefox, WebKit, iPad Mini emulation |
+| macOS 15 (Intel) | Chromium, Firefox, WebKit, iPad Mini emulation |
 | Windows Server 2025 | Chromium, Firefox, WebKit, Google Chrome, Microsoft Edge |
 
-WebKit and tablet emulation do not replace testing on actual Safari or iPadOS devices.
+The standard Intel macOS 15 runner is used to avoid ARM64 runner capacity delays; the AssignmentID review candidate also passed the macOS ARM64 browser suite. WebKit and tablet emulation do not replace testing on actual Safari or iPadOS devices.
 
 ## GitHub Actions
 
@@ -41,7 +41,8 @@ The integration reference is the coordinated Y3 version `3.1.0+261230.0`, commit
 From the repository root:
 
 ```sh
-git clone --depth 1 --branch v3.261216.0 https://github.com/tohru-murakami/Yukari_Code_3.git .ci-yukari3
+git clone --no-checkout https://github.com/tohru-murakami/Yukari_Code_3.git .ci-yukari3
+git -C .ci-yukari3 checkout --detach 8f13002b067a1833d7afe8c87b1ed3b2f090f1f0
 git -C .ci-yukari3 rev-parse HEAD
 cd Developer
 npm ci
