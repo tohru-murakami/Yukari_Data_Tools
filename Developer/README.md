@@ -1,8 +1,12 @@
 # Yukari Data Tools development
 
-[English](README.md) · [日本語 (Japanese)](README_JA.md)
+Developer documentation is maintained in English. The application, user guides, and questionnaires retain three-language support.
 
-English is the primary language for developer documentation. The Japanese translation is retained during the transition. Beginning with the next release, developer documentation will be maintained in English only. This policy does not change the three-language support for the application, user guides, or questionnaires.
+## Release numbering
+
+Both Yukari 3 and Yukari Data Tools use [Semantic Versioning 2.0.0](https://semver.org/) with a Japanese Standard Time release-date build identifier: `MAJOR.MINOR.PATCH+YYMMDD.R`. Increase MAJOR for incompatible public-interface changes, MINOR for backward-compatible features, and PATCH for backward-compatible fixes. Change the core version when the released functionality changes; the date and same-day build counter are metadata, not SemVer precedence. The counter starts at zero on each release date.
+
+The legacy Yukari 3 release `3.261216.0` is the generation-3 baseline under the previous date-based scheme; it is not retroactively renamed or compared numerically to the new scheme. The first release under this policy is `3.1.0+261230.0`. Keep the two applications' versions aligned for coordinated releases. Use the same version in `CITATION.cff`, Git tags (with a leading `v`), and distribution ZIP filenames.
 
 ## Prerequisites and local development
 

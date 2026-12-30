@@ -6,6 +6,8 @@
 
 [日本語](../README.md) · [English](README_EN.md) · [Bahasa Indonesia](README_ID.md)
 
+**Versi: 3.1.0+261230.0** — [Riwayat perubahan](../CHANGELOG.md). Gunakan versi Yukari 3 dan Yukari Data Tools yang sesuai untuk mencegah tertukarnya daftar mahasiswa melalui AssignmentID.
+
 Yukari Data Tools adalah aplikasi peramban untuk menyiapkan survei preferensi tim mahasiswa dan mengolah jawabannya. Aplikasi ini memberikan kode kepada setiap mahasiswa dan mengekspor data survei untuk [Yukari 3](https://github.com/tohru-murakami/Yukari_Code_3), yang menghitung pembagian tim. Daftar berkode kemudian digunakan untuk mengembalikan nomor induk dan nama mahasiswa pada hasil pembagian.
 
 ## Coba dengan daftar contoh
@@ -29,7 +31,7 @@ Bahasa antarmuka dan bahasa formulir dapat dipilih secara terpisah.
 [Panduan Google Forms](Google_Forms_Guide_ID.md) — Petunjuk pembuatan formulir menggunakan Apps Script atau secara manual.
 
 - [Data contoh](<../Sample Data/>) — Satu kelas berisi 127 mahasiswa dan kelas berisi 100 mahasiswa yang terbagi dalam kelompok yang sudah ada.
-- [Dokumentasi pengembangan dan kode sumber (bahasa Inggris)](../Developer/) · [Terjemahan bahasa Jepang](../Developer/README_JA.md)
+- [Dokumentasi pengembangan dan kode sumber (bahasa Inggris)](../Developer/)
 
 ## Lingkungan penggunaan dan privasi
 

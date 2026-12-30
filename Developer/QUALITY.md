@@ -32,9 +32,9 @@ WebKit and tablet emulation do not replace testing on actual Safari or iPadOS de
 
 ## GitHub Actions
 
-Open the repository’s **Actions → Yukari Data Tools quality**. Core and Chromium smoke checks run on each push and pull request. Select **Run workflow → release** for the expanded matrix before publishing; pushing a version tag beginning with `v` also triggers it. The workflow checks quality only and does not create or publish a release. Logs and browser reports are retained for seven days.
+Open the repository’s **Actions → Yukari Data Tools quality**. Core and Chromium smoke checks run on each push and pull request. Select **Run workflow → release** for the expanded matrix before publishing; pushing a version tag beginning with `v` or a `review/*` branch also triggers it. The workflow checks quality and packages the distribution as a ZIP artifact after all required tests pass; it does not publish a release. Obtain the owner’s final approval before publishing. Logs and browser reports are retained for seven days.
 
-The integration reference is the Y3 release `v3.261216.0`, commit `102cf3f2986088da4e16da44eb9d875cd421b027`. It is checked out separately from its public repository. Pinning prevents unrelated future Y3 changes from altering the test baseline. Review and update the reference when supporting a new Y3 release.
+The integration reference is the coordinated Y3 version `3.1.0+261230.0`, commit `8f13002b067a1833d7afe8c87b1ed3b2f090f1f0`. It is checked out separately from its public repository. Pinning prevents unrelated future Y3 changes from altering the test baseline. Review and update the reference when supporting a new Y3 release.
 
 ## Run locally
 

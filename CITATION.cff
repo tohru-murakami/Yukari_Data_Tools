@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: >-
+  Please cite Yukari Data Tools if you use this software and record the
+  version or commit and settings used. If you describe the Yukari method,
+  please also cite Murakami et al. (2025), https://doi.org/10.1002/ase.70124.
+type: software
+title: Yukari Data Tools
+version: "3.1.0+261230.0"
+date-released: 2026-12-30
+authors:
+  - family-names: Murakami
+    given-names: Tohru
+repository-code: "https://github.com/tohru-murakami/Yukari_Data_Tools"
+license: MIT
+abstract: >-
+  A companion offline browser application for anonymous student-code
+  assignment, questionnaire preparation, response conversion and roster
+  restoration for Yukari 3 team assignments.

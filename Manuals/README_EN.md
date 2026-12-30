@@ -6,6 +6,8 @@
 
 [日本語](../README.md) · [English](README_EN.md) · [Bahasa Indonesia](README_ID.md)
 
+**Version: 3.1.0+261230.0** — [Changelog](../CHANGELOG.md). Use matching versions of Yukari 3 and Yukari Data Tools for AssignmentID-based roster mix-up prevention.
+
 Yukari Data Tools is a browser application for preparing student team preference surveys and converting their responses. It assigns student codes and exports survey data for [Yukari 3](https://github.com/tohru-murakami/Yukari_Code_3), which computes team assignments. You can then use the coded roster to restore student IDs and names to the results.
 
 ## Try the sample roster
@@ -29,7 +31,7 @@ You can choose the interface language and the survey language independently.
 [Google Forms Guide](Google_Forms_Guide_EN.md) — Instructions for Apps Script and manual form creation.
 
 - [Sample data](<../Sample Data/>) — A single class of 127 students and a class of 100 students divided into existing groups.
-- [Developer documentation and source code](../Developer/) · [Japanese translation](../Developer/README_JA.md)
+- [Developer documentation and source code](../Developer/)
 
 ## Privacy and system requirements
 

@@ -6,6 +6,8 @@
 
 [日本語](README.md) · [English](Manuals/README_EN.md) · [Bahasa Indonesia](Manuals/README_ID.md)
 
+**バージョン：3.1.0+261230.0** — [更新履歴](CHANGELOG.md)。割付IDによる名簿取り違え防止は、Yukari 3 と Yukari Data Tools の対応版を組み合わせて使用してください。
+
 Yukari Data Toolsは、学生の班分けに使うアンケートの準備と、回答データの変換を支援するブラウザアプリです。名簿から学生コードを割り付け、回答を[Yukari 3](https://github.com/tohru-murakami/Yukari_Code_3)で読み込める形式に変換します。班の組み合わせはYukari 3で計算し、その結果をこのアプリで学籍番号・氏名付きの班名簿に戻せます。
 
 ## まず架空の名簿で試す
@@ -29,7 +31,7 @@ Yukari Data Toolsは、学生の班分けに使うアンケートの準備と、
 [Googleフォーム作成ガイド](Manuals/Google_Forms_Guide_JA.md)　Apps Scriptと手作業の両方の手順
 
 - [サンプルデータ](<Sample Data/>)　単一クラス127人と、既存グループ別に班編成する100人の例
-- [開発者向け資料とソースコード（英語・主文書）](Developer/) · [日本語版](Developer/README_JA.md)
+- [開発者向け資料とソースコード（英語）](Developer/)
 
 ## 動作環境とデータの管理
 
